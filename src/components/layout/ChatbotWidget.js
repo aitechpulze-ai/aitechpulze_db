@@ -155,12 +155,13 @@ export default function ChatbotWidget() {
               <div className="p-3 border-t border-white/10 bg-black/20 flex flex-col gap-3">
                 {/* Quick Replies */}
                 {messages.length < 3 && !isLoading && (
-                  <div className="flex gap-2 overflow-x-auto pb-1 hide-scrollbar">
+                  <div className="flex gap-2 overflow-x-auto pb-1 hide-scrollbar" style={{scrollbarWidth:'none'}}>
                     {quickReplies.map((reply, idx) => (
                       <button
                         key={idx}
                         onClick={() => handleQuickReply(reply)}
-                        className="whitespace-nowrap bg-white/5 hover:bg-white/10 border border-white/10 text-[#00F0FF] text-xs px-3 py-1.5 rounded-full transition-colors flex-shrink-0"
+                        className="whitespace-nowrap bg-white/5 hover:bg-white/10 border border-white/10 text-[#00F0FF] text-xs px-3 py-1.5 rounded-full transition-colors flex-shrink-0 max-w-[160px] truncate"
+                        title={reply}
                       >
                         {reply}
                       </button>

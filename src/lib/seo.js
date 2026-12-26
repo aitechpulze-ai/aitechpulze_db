@@ -1,6 +1,7 @@
 export const SITE = {
   name: "AiTechPulze",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.aitechpulze.com").replace("://aitechpulze.com", "://www.aitechpulze.com").replace(/\/$/, ""),
+  // Always canonical www — strip trailing slash, force www prefix
+  url: "https://www.aitechpulze.com",
   description:
     "Based in Tiruppur & Coimbatore, AiTechPulze builds websites, apps and AI tools online for startups and businesses across Tamil Nadu with weekly WhatsApp updates.",
 };
@@ -28,7 +29,7 @@ export function buildMetadata({
     openGraph: { 
       title: title || SITE.name, 
       description, 
-      url, 
+      url,   // www self-referencing per page
       siteName: SITE.name, 
       images: [{ url: ogImage, width: 1200, height: 630, alt: title || SITE.name }], 
       type: "website",

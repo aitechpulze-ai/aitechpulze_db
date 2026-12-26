@@ -89,6 +89,10 @@ const nextConfig = {
       r("/portal/student", "/portal/student/dashboard"),
       r("/portal/mentor", "/portal/mentor/dashboard"),
       r("/portal/admin", "/portal/admin/dashboard"),
+      // Duplicate SEO page — 301 to canonical
+      r("/website-development-company-tiruppur", "/web-development-company-tiruppur"),
+      // Digital marketing is not an approved service — redirect to services
+      r("/digital-marketing-agency-tiruppur", "/services"),
     ];
   },
 };

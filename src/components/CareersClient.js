@@ -353,7 +353,7 @@ export default function CareersClient({ whatsapp }) {
             </h2>
             <p className="text-sm text-[#8b93b0] max-w-xl mx-auto leading-relaxed mb-6">
               We don&apos;t have active job openings at the moment. If you&apos;re a student looking for
-              hands-on experience, our mentored internship program is open. You can also drop your
+              hands-on experience, our mentored internship program is <strong className="text-white">open — join anytime</strong>. You can also drop your
               profile on WhatsApp for future roles.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
@@ -372,7 +372,7 @@ export default function CareersClient({ whatsapp }) {
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold text-white border border-white/15 bg-white/5 hover:bg-white/10 transition-all"
               >
                 <IconWhatsApp />
-                Join Talent Pool
+                Share Your Profile
               </a>
             </div>
           </motion.div>

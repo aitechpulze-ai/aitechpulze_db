@@ -190,7 +190,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <p className="text-xs text-white/25">
-              © {new Date().getFullYear()} AiTechPulze. All rights reserved.
+              &copy; {new Date().getFullYear()} AiTechPulze. All rights reserved.
             </p>
             <span className="hidden sm:block w-1 h-1 rounded-full bg-white/15" />
             <div className="flex items-center gap-2.5">

@@ -49,10 +49,11 @@ const plans = [
 ];
 
 const prices = [
-  ["Landing page","4,999"], ["Business website","9,999"], ["E-commerce","19,999"],
-  ["Web app / dashboard","24,999"], ["Mobile app MVP","39,999"], ["AI / WhatsApp chatbot","9,999"],
-  ["Custom AI / ML","19,999"], ["CRM / ERP / billing","39,999"], ["SaaS MVP","49,999"],
-  ["Data dashboard","14,999"], ["Maintenance","1,999/month"]
+  ["Landing page","4,999"], ["Business website","9,999"], ["E-commerce store","19,999"],
+  ["Web app / portal","24,999"], ["Data dashboard","14,999"], ["Mobile app MVP","39,999"],
+  ["AI / WhatsApp chatbot","9,999"], ["Custom AI / ML model","19,999"],
+  ["CRM / ERP / billing","39,999"], ["SaaS MVP","49,999"],
+  ["Maintenance","1,999/month"]
 ];
 
 export default function Pricing() {

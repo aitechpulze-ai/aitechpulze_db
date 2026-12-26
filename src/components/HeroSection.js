@@ -17,6 +17,13 @@ export default function HeroSection() {
         <p className={styles.badge}>MSME Registered · {site.msme}</p>
         <h1><span>Websites, Apps &amp; AI Tools</span>{" "}for Startups and Businesses in Tamil Nadu</h1>
         <p className={styles.intro}>{site.subtext}</p>
+        <div className={styles.pricing}>
+          <span>Websites from <strong>₹4,999</strong></span>
+          <span aria-hidden="true">·</span>
+          <span>Business sites from <strong>₹9,999</strong></span>
+          <span aria-hidden="true">·</span>
+          <span className={styles.rating}>⭐ <strong>4.8</strong> on Google</span>
+        </div>
         <div className={styles.actions}>
           <Link href="/get-quote">
             <SpotlightCard className={styles.heroCard} contentClassName={styles.heroBody}>

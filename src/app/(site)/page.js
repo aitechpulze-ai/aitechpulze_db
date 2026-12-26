@@ -14,7 +14,7 @@ import { site } from "@/content/site";
 import { work } from "@/content/work";
 import { buildMetadata } from "@/lib/seo";
 
-export const metadata = buildMetadata({title: site.tagline, description: site.subtext});
+export const metadata = buildMetadata({title: site.tagline, description: site.subtext, path: "/"});
 
 export default function HomePage() {
   return <div className={styles.home}>
@@ -128,7 +128,7 @@ export default function HomePage() {
                             aria-label={`View website for ${item.name} (opens in a new tab)`}
                             className="inline-flex items-center gap-1 text-slate-300 transition-colors hover:text-white"
                           >
-                            View website <span aria-hidden="true">↗</span>
+                            {item.projectType ? item.projectType : "View live site"} <span aria-hidden="true">↗</span>
                           </a>
                         ) : (
                           <span className="text-xs text-slate-500">Featured Project</span>
