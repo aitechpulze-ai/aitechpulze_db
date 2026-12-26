@@ -68,14 +68,14 @@ export async function POST(req) {
   const quoteData = { ...data, requirementsUrl };
 
 
-  // Emails must never break the form: the quote is already saved.
+  // Admin email is the delivery channel for quote requests.
   const admin = quoteAdminMail(quoteData);
   const client = quoteClientMail(quoteData);
-  const results = await Promise.allSettled([
-    sendMail({ to: process.env.ADMIN_NOTIFY_EMAIL, replyTo: data.email, ...admin }),
-    sendMail({ to: data.email, ...client }),
-  ]);
-  results.forEach((r) => r.status === "rejected" && console.error("Quote mail failed:", r.reason));
-
+  try {
+    await sendMail({ to: process.env.ADMIN_NOTIFY_EMAIL, replyTo: data.email, ...admin });
+  } catch {
+    return NextResponse.json({ error: "Could not deliver your request. Please retry or contact us on WhatsApp." }, { status: 502 });
+  }
+  await sendMail({ to: data.email, ...client }).catch(error => console.error("Quote confirmation failed:", error));
   return NextResponse.json({ ok: true });
 }

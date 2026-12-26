@@ -11,6 +11,7 @@
  * - Related projects
  */
 "use client";
+import { use } from "react";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
@@ -36,10 +37,7 @@ function getRelatedProjects(currentSlug, category) {
 }
 
 export default function ProjectDetailPage({ params }) {
-  const resolvedParams = params instanceof Promise ? null : params;
-  if (!resolvedParams) return null;
-  
-  const { slug } = resolvedParams;
+  const { slug } = use(params);
   const project = getProjectBySlug(slug);
   if (!project) notFound();
 
@@ -80,7 +78,7 @@ export default function ProjectDetailPage({ params }) {
             transition={{ duration: 0.6 }}
           >
             <Link 
-              href="/#products" 
+              href="/work"
               className="inline-flex items-center gap-2 text-sm text-[#00F0FF] hover:underline mb-6"
             >
               <span aria-hidden="true">←</span>

@@ -1,8 +1,8 @@
 export const SITE = {
   name: "AiTechPulze",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://aitechpulze.com",
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://aitechpulze.com").replace("://www.aitechpulze.com", "://aitechpulze.com").replace(/\/$/, ""),
   description:
-    "AiTechPulze builds websites, AI tools and software for growing businesses. MSME registered, Tamil Nadu, India.",
+    "Based in Tiruppur & Coimbatore, AiTechPulze builds websites, apps and AI tools online for startups and businesses across Tamil Nadu with weekly WhatsApp updates.",
 };
 
 export function buildMetadata({ 
@@ -48,10 +48,11 @@ export function buildMetadata({
 
 export const organizationJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": "LocalBusiness",
+  areaServed: "Tamil Nadu",
   name: SITE.name,
   url: SITE.url,
-  logo: `${SITE.url}/favicon.png`,
+  logo: `${SITE.url}/icon.png`,
   email: "info@aitechpulze.com",
   telephone: "+91 95857 76088",
   foundingDate: "2023",
@@ -61,11 +62,6 @@ export const organizationJsonLd = {
     addressRegion: "Tamil Nadu", 
     addressCountry: "IN" 
   },
-  sameAs: [
-    "https://www.linkedin.com/company/aitechpulze",
-    "https://twitter.com/aitechpulze",
-    "https://github.com/aitechpulze"
-  ],
   contactPoint: {
     "@type": "ContactPoint",
     telephone: "+91 95857 76088",
@@ -88,17 +84,9 @@ export const websiteJsonLd = {
     name: SITE.name,
     logo: {
       "@type": "ImageObject",
-      url: `${SITE.url}/favicon.png`
+      url: `${SITE.url}/icon.png`
     }
   },
-  potentialAction: {
-    "@type": "SearchAction",
-    target: {
-      "@type": "EntryPoint",
-      urlTemplate: `${SITE.url}/search?q={search_term_string}`
-    },
-    "query-input": "required name=search_term_string"
-  }
 };
 
 // Service schema generator
@@ -151,7 +139,7 @@ export function generateArticleSchema(post, author) {
       name: SITE.name,
       logo: {
         "@type": "ImageObject",
-        url: `${SITE.url}/favicon.png`
+        url: `${SITE.url}/icon.png`
       }
     },
     mainEntityOfPage: {

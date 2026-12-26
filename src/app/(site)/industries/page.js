@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import SpotlightCard from "@/components/SpotlightCard";
 import CircuitDivider from "@/components/svg/CircuitDivider";
@@ -10,8 +10,24 @@ import { work } from "@/content/work";
 import { staggerContainer, staggerItem } from "@/utils/animations";
 import PageBackground from "@/components/PageBackground";
 
+function scrollToIndustry(node) {
+  if (node && window.location.hash === "#" + node.id) node.scrollIntoView();
+}
+
 export default function IndustriesPage() {
   const [selectedIndustry, setSelectedIndustry] = useState(null);
+
+  useEffect(() => {
+    function showLinkedIndustry() {
+      const slug = window.location.hash.slice(1);
+      if (industries.some(industry => industry.slug === slug)) {
+        setSelectedIndustry(slug);
+      }
+    }
+    showLinkedIndustry();
+    window.addEventListener("hashchange", showLinkedIndustry);
+    return () => window.removeEventListener("hashchange", showLinkedIndustry);
+  }, []);
 
   return (
     <>
@@ -44,7 +60,7 @@ export default function IndustriesPage() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-xl text-[#8b93b0] max-w-3xl mx-auto leading-relaxed"
           >
-            Deep domain expertise meets cutting-edge AI technology. We don't just build software—we solve industry-specific challenges with solutions that drive measurable business outcomes.
+            Explore how we build software for Tamil Nadu businesses, from shipment tracking and online stores to factory production planning.
           </motion.p>
 
           {/* Stats strip */}
@@ -56,8 +72,6 @@ export default function IndustriesPage() {
           >
             {[
               { value: "8+", label: "Industries" },
-              { value: "50+", label: "Projects Delivered" },
-              { value: "30+", label: "Happy Clients" },
             ].map((s) => (
               <div key={s.label} className="px-6 py-3 rounded-lg bg-white/5 border border-white/10">
                 <div className="text-2xl font-bold text-[#00F0FF]">{s.value}</div>
@@ -118,10 +132,12 @@ export default function IndustriesPage() {
 
       {/* Selected Industry Details */}
       {selectedIndustry && industries.find(i => i.slug === selectedIndustry) && (
-        <IndustryDetail
-          industry={industries.find(i => i.slug === selectedIndustry)}
-          onClose={() => setSelectedIndustry(null)}
-        />
+        <div key={selectedIndustry} id={selectedIndustry} className="scroll-mt-28" ref={scrollToIndustry}>
+          <IndustryDetail
+            industry={industries.find(i => i.slug === selectedIndustry)}
+            onClose={() => setSelectedIndustry(null)}
+          />
+        </div>
       )}
 
       <CircuitDivider />
@@ -141,7 +157,7 @@ export default function IndustriesPage() {
                 Ready to Transform Your Industry?
               </h2>
               <p className="text-[#8b93b0] mb-8 max-w-2xl mx-auto">
-                Let's discuss how our domain expertise and AI solutions can solve your specific challenges.
+                Let&apos;s discuss how our domain expertise and AI solutions can solve your specific challenges.
               </p>
               <div className="flex flex-wrap gap-4 justify-center">
                 <MagneticButton href="/get-quote" variant="primary">
@@ -316,7 +332,7 @@ function IndustryDetail({ industry, onClose }) {
                 {caseStudyProject.testimonial && (
                   <div className="flex items-center justify-center">
                     <blockquote className="p-6 rounded-xl bg-white/5 border border-white/10">
-                      <p className="text-white italic mb-4">"{caseStudyProject.testimonial.quote}"</p>
+                      <p className="text-white italic mb-4">&quot;{caseStudyProject.testimonial.quote}&quot;</p>
                       <footer className="text-sm">
                         <div className="font-semibold text-[#7B2CBF]">{caseStudyProject.testimonial.author}</div>
                         <div className="text-[#8b93b0]">{caseStudyProject.testimonial.role}</div>

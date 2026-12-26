@@ -7,15 +7,15 @@ import PageBackground from "@/components/PageBackground";
 export const metadata = buildMetadata({
   title: "Academy",
   description:
-    "AiTechPulze Academy: internships, academic project support, IEEE and final year project help, and open positions in Coimbatore and Tirupur.",
+    "AiTechPulze Academy: internships, academic project support, IEEE and final year project help, and open positions in Coimbatore and Tiruppur.",
   path: "/academy",
   keywords: [
     "engineering final year projects Coimbatore",
-    "IEEE projects Tirupur",
+    "IEEE projects Tiruppur",
     "IT internships Coimbatore",
     "computer science academic projects",
     "software training institute Coimbatore",
-    "student internships Tirupur",
+    "student internships Tiruppur",
     "BTech final year projects Tamil Nadu",
     "MCA projects Coimbatore"
   ]

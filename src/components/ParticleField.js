@@ -2,15 +2,18 @@
 
 import { useEffect, useRef } from "react";
 
+import { usePathname } from "next/navigation";
+
 const PARTICLE_COUNT = 80;
 const CONNECTION_DIST = 140;
-const COLORS = ["#00F0FF", "#7B2CBF", "#2563EB"];
+const COLORS = ["#00F0FF", "#7B2CBF", "#2563EB", "#A855F7"];
 
 export default function ParticleField() {
+  const isHome = usePathname() === "/";
   const canvasRef = useRef(null);
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (isHome || window.matchMedia("(prefers-reduced-motion: reduce), (max-width: 767px)").matches) return;
 
     const canvas = canvasRef.current;
     if (!canvas) return;
@@ -34,10 +37,6 @@ export default function ParticleField() {
 
     window.addEventListener("mousemove", handleMouseMove);
     document.addEventListener("mouseleave", handleMouseLeave);
-
-    const PARTICLE_COUNT = window.innerWidth < 768 ? 60 : 120;
-    const CONNECTION_DIST = 160;
-    const COLORS = ["#00F0FF", "#7B2CBF", "#2563EB", "#A855F7"];
 
     const particles = Array.from({ length: PARTICLE_COUNT }, () => ({
       x: Math.random() * W,
@@ -81,14 +80,11 @@ export default function ParticleField() {
             ctx.beginPath();
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[j].x, particles[j].y);
-            // Create a gradient line between the two particles
-            const grad = ctx.createLinearGradient(particles[i].x, particles[i].y, particles[j].x, particles[j].y);
-            grad.addColorStop(0, particles[i].color.replace(')', `,${opacity})`).replace('rgb', 'rgba'));
-            grad.addColorStop(1, particles[j].color.replace(')', `,${opacity})`).replace('rgb', 'rgba'));
-            
-            ctx.strokeStyle = grad;
+            ctx.globalAlpha = opacity;
+            ctx.strokeStyle = particles[i].color;
             ctx.lineWidth = 0.8;
             ctx.stroke();
+            ctx.globalAlpha = 1;
           }
         }
       }
@@ -160,7 +156,9 @@ export default function ParticleField() {
       window.removeEventListener("mousemove", handleMouseMove);
       document.removeEventListener("mouseleave", handleMouseLeave);
     };
-  }, []);
+  }, [isHome]);
+
+  if (isHome) return null;
 
   return (
     <canvas

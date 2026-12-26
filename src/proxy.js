@@ -9,7 +9,7 @@ const rules = [
   ["/portal/admin", "ADMIN"],     ["/api/admin", "ADMIN"],
 ];
 
-export async function middleware(req) {
+export async function proxy(req) {
   const { pathname } = req.nextUrl;
   const rule = rules.find(([prefix]) => pathname.startsWith(prefix));
   if (!rule) return NextResponse.next();

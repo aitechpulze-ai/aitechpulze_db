@@ -5,76 +5,79 @@ import Link from "next/link";
 import PageBackground from "@/components/PageBackground";
 
 const PROJECT_TYPES = [
-  { id: "ai_ml", name: "AI / Machine Learning", price: 4500 },
-  { id: "web_dev", name: "Website Development", price: 3000 },
-  { id: "full_stack", name: "Full Stack Application", price: 4000 },
-  { id: "data_dash", name: "Data Analytics Dashboard", price: 3500 },
-  { id: "iot", name: "Hardware + Software (IoT)", price: 6000 },
-  { id: "fyp", name: "Final Year Project", price: 2500 },
-  { id: "startup_mvp", name: "Startup MVP", price: 4500 },
-  { id: "full_build", name: "Full Build + Deployment", price: 20000 },
+  { id: "ai_ml", name: "AI / Machine Learning", price: 14999 },
+  { id: "web_dev", name: "Website Development", price: 9999 },
+  { id: "full_stack", name: "Full Stack Application", price: 24999 },
+  { id: "data_dash", name: "Data Analytics Dashboard", price: 14999 },
+  { id: "iot", name: "IoT (hardware extra)", price: 19999 },
+  { id: "fyp", name: "Final Year Project", price: 4999 },
+  { id: "startup_mvp", name: "Startup MVP", price: 29999 },
+  { id: "full_build", name: "Full Build + Deployment", price: 49999 },
 ];
 
 const FEATURES = [
   { 
     id: "seo", 
-    name: "SEO Optimization", 
-    price: 200,
+    name: "Advanced SEO",
+    price: 2999,
     icon: <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
   },
   { 
     id: "payment", 
-    name: "Payment Gateway", 
-    price: 300,
+    name: "Payment Gateway",
+    price: 2999,
     icon: <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" /></svg>
   },
   { 
     id: "admin", 
-    name: "Admin Dashboard", 
-    price: 400,
+    name: "Admin Dashboard",
+    price: 4999,
     icon: <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
   },
   { 
     id: "mobile", 
-    name: "Mobile Responsive", 
-    price: 200,
+    name: "Mobile Responsive",
+    price: 0,
     icon: <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
   },
   { 
     id: "api", 
-    name: "API Integration", 
-    price: 300,
+    name: "API Integration (per API)",
+    price: 2999,
     icon: <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 9l3 3-3 3m5 0h3M5 20h14a2 2 0 002-2V6a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" /></svg>
   },
   { 
     id: "domain", 
-    name: "Domain & Deployment", 
-    price: 2000,
+    name: "Domain & Deployment (domain and hosting charged at cost)",
+    price: 2999,
     icon: <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" /></svg>
   },
   { 
     id: "db", 
-    name: "Database Integration", 
-    price: 300,
+    name: "Advanced Database",
+    price: 2999,
     icon: <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" /></svg>
   },
   { 
     id: "auth", 
-    name: "User Authentication", 
-    price: 250,
+    name: "User Authentication",
+    price: 1999,
     icon: <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" /></svg>
   },
   { 
     id: "email", 
-    name: "Email Notifications", 
-    price: 150,
+    name: "Email Notifications",
+    price: 1499,
     icon: <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
   },
+  { id: "whatsapp", name: "WhatsApp Integration", price: 2999, icon: "WA" },
+  { id: "chatbot", name: "AI Chatbot", price: 9999, icon: "AI" },
 ];
 
 export default function NewQuotePage() {
   const [step, setStep] = useState(1);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState("");
   const [success, setSuccess] = useState(false);
   
   const [formData, setFormData] = useState({
@@ -82,20 +85,23 @@ export default function NewQuotePage() {
     phone: "",
     email: "",
     projectTypeId: "",
-    features: [],
+    features: ["mobile"],
+    audience: "",
+    apiCount: 1,
     description: "",
     requirementsFile: null,
   });
 
   // Derived state
-  const isStep1Valid = formData.name.trim() !== "" && formData.phone.trim() !== "" && formData.email.trim() !== "";
+  const isStep1Valid = formData.audience && formData.name.trim().length >= 2 && formData.phone.trim() !== "" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim());
   const isStep2Valid = formData.projectTypeId !== "";
   
   const selectedProject = PROJECT_TYPES.find((p) => p.id === formData.projectTypeId);
   const selectedFeatures = FEATURES.filter((f) => formData.features.includes(f.id));
   
+  const paidCount = selectedFeatures.filter(f => f.price > 0).length;
   const baseCost = selectedProject ? selectedProject.price : 0;
-  const featuresCost = selectedFeatures.reduce((acc, curr) => acc + curr.price, 0);
+  const featuresCost = selectedFeatures.reduce((acc, curr) => acc + curr.price * (curr.id === "api" ? (formData.apiCount || 1) : 1), 0);
   const totalCost = baseCost + featuresCost;
 
   const handleNext = () => {
@@ -125,15 +131,16 @@ export default function NewQuotePage() {
   };
 
   const handleSubmit = async () => {
+    setSubmitError("");
     setIsSubmitting(true);
     try {
       const payload = new FormData();
       payload.append("name", formData.name);
       payload.append("email", formData.email);
       payload.append("phone", formData.phone);
-      payload.append("project_type", selectedProject?.name || "");
+      payload.append("project_type", formData.audience + " • " + selectedProject.name);
       
-      const featuresString = selectedFeatures.map(f => f.name).join(", ");
+      const featuresString = selectedFeatures.map(f => f.id === "api" ? f.name + " × " + formData.apiCount : f.name).join(", ");
       if (featuresString) {
         payload.append("description", formData.description ? `${formData.description}\n\nFeatures selected: ${featuresString}` : `Features selected: ${featuresString}`);
       } else {
@@ -152,12 +159,13 @@ export default function NewQuotePage() {
       });
 
       if (!res.ok) {
-        console.error("API error", await res.text());
+        const result = await res.json();
+        setSubmitError(result.error || "Please try again.");
+        return;
       }
       setSuccess(true);
     } catch (error) {
-      console.error("Error submitting quote:", error);
-      setSuccess(true);
+      setSubmitError("Could not submit your quote. Please try again.");
     } finally {
       setIsSubmitting(false);
     }
@@ -231,6 +239,11 @@ export default function NewQuotePage() {
           {step === 1 && (
             <div className="p-8">
               <h2 className="text-2xl font-bold text-white mb-6">Step 1: Your Information</h2>
+              <fieldset className="mb-6"><legend className="mb-3">Who is this for?</legend>
+                {["Student","Startup","Business"].map(type => <label key={type} className="inline-flex gap-2 mr-5 py-2 cursor-pointer">
+                  <input type="radio" name="audience" checked={formData.audience === type} onChange={() => setFormData({...formData, audience:type})} />{type}
+                </label>)}
+              </fieldset>
               <div className="space-y-5">
                 <div>
                   <label className="block text-sm font-medium text-white/80 mb-1">Full Name</label>
@@ -280,7 +293,7 @@ export default function NewQuotePage() {
                     className={`text-left p-4 rounded-xl border-2 transition-all ${formData.projectTypeId === pt.id ? 'border-[#00F0FF] bg-[#7B2CBF]/10' : 'border-white/10 hover:border-white/20 bg-[#0a0a0a]'}`}
                   >
                     <div className="flex justify-between items-start">
-                      <h3 className={`font-semibold ${formData.projectTypeId === pt.id ? 'text-indigo-900' : 'text-white'}`}>{pt.name}</h3>
+                      <h3 className={`font-semibold ${formData.projectTypeId === pt.id ? 'text-cyan-200' : 'text-white'}`}>{pt.name}</h3>
                       {formData.projectTypeId === pt.id && (
                         <svg className="w-5 h-5 text-[#00F0FF]" fill="currentColor" viewBox="0 0 20 20"><path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" /></svg>
                       )}
@@ -321,20 +334,24 @@ export default function NewQuotePage() {
                         </div>
                         <input 
                           type="checkbox" 
-                          checked={isSelected}
+                          disabled={f.id === "mobile"} checked={isSelected}
                           onChange={() => toggleFeature(f.id)}
                           className="sr-only"
                         />
                       </div>
                       <div className="mt-4 flex-grow flex justify-between items-end w-full">
                         <span className={`text-sm font-semibold ${isSelected ? 'text-white' : 'text-white/80'}`}>{f.name}</span>
-                        <span className={`text-sm font-bold ${isSelected ? 'text-[#00F0FF]' : 'text-[#8b93b0]/80'}`}>+₹{f.price}</span>
+                        <span className={`text-sm font-bold ${isSelected ? 'text-[#00F0FF]' : 'text-[#8b93b0]/80'}`}>{f.price ? "+₹" + f.price.toLocaleString("en-IN") : "Included"}</span>
                       </div>
                     </label>
                   );
                 })}
               </div>
 
+              {formData.features.includes("api") && <label className="block mb-6">Number of APIs
+                <input type="number" min="1" className="ml-4 w-24 p-2 bg-slate-900" value={formData.apiCount || ""} onBlur={() => { if (!formData.apiCount) setFormData({...formData, apiCount: 1}); }}
+                  onChange={e => setFormData({...formData, apiCount: e.target.value === "" ? 0 : Math.max(1, Math.floor(Number(e.target.value) || 1))})} />
+              </label>}
               <div>
                 <label className="block text-sm font-medium text-white/80 mb-2">Project Description (Optional)</label>
                 <textarea 
@@ -363,11 +380,14 @@ export default function NewQuotePage() {
           {step === 4 && (
             <div className="p-8">
               <h2 className="text-2xl font-bold text-white mb-6">Step 4: Review & Submit</h2>
+              {submitError && <p role="alert" className="text-red-300">{submitError}</p>}
+              <p className="mb-4">{selectedFeatures.map(f => f.name + (f.id === "api" ? " × " + formData.apiCount : "")).join(" · ")}</p>
+              <p className="mb-6 text-slate-300">Estimated starting price. Final quote depends on features and timeline. 50% advance to start, 50% before launch. Quote valid for 15 days.</p>
               
               <div className="bg-[#03040B] rounded-xl p-6 border border-white/15 mb-6">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                   <div>
-                    <h3 className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3">Contact Info</h3>
+                    <h3 className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3">Contact Info · {formData.audience}</h3>
                     <p className="font-medium text-white">{formData.name}</p>
                     <p className="text-sm text-[#8b93b0]">{formData.email}</p>
                     <p className="text-sm text-[#8b93b0]">{formData.phone}</p>
@@ -376,8 +396,8 @@ export default function NewQuotePage() {
                     <h3 className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3">Project Summary</h3>
                     <p className="font-bold text-white">{selectedProject?.name}</p>
                     <p className="text-sm text-[#8b93b0]">
-                      {selectedFeatures.length > 0 
-                        ? `${selectedFeatures.length} Add-on${selectedFeatures.length > 1 ? 's' : ''} Selected` 
+                      {paidCount > 0
+                        ? `${paidCount} Add-on${paidCount > 1 ? 's' : ''} Selected`
                         : 'No add-ons selected'}
                     </p>
                   </div>

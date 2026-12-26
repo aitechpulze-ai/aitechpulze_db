@@ -1,4 +1,5 @@
 "use client";
+import { use } from "react";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
@@ -7,10 +8,7 @@ import { blogPosts, getRelatedPosts, formatDate } from "@/content/blog/index";
 import { staggerContainer, staggerItem } from "@/utils/animations";
 
 export default function BlogPostPage({ params }) {
-  const resolvedParams = params instanceof Promise ? null : params;
-  if (!resolvedParams) return null;
-  
-  const { slug } = resolvedParams;
+  const { slug } = use(params);
   const post = blogPosts.find((p) => p.slug === slug);
   if (!post) notFound();
 

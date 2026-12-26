@@ -3,7 +3,11 @@ import { services } from "@/content/services";
 import { work } from "@/content/work";
 import { blogPosts } from "@/content/blog/index";
 
+import { business, tracks } from "@/content/offers";
+
 const staticPaths = [
+  ...[...business.map(item => item.path), ...tracks.map(([slug]) => "/academy/internships/" + slug), "/verify", "/terms"]
+    .map(path => ({ path, priority: 0.8, changeFreq: "monthly" })),
   { path: "", priority: 1.0, changeFreq: "daily" }, // Homepage
   { path: "/services", priority: 0.9, changeFreq: "weekly" },
   { path: "/industries", priority: 0.9, changeFreq: "weekly" },

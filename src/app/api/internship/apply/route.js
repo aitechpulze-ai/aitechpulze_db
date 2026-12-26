@@ -35,14 +35,15 @@ export async function POST(req) {
   const data = { ...parsed.data, email: parsed.data.email.toLowerCase() };
 
   const file = form.get("resume");
-  if (!file || typeof file === "string" || file.size === 0) {
-    return NextResponse.json({ error: "Resume (PDF) is required" }, { status: 400 });
-  }
-  if (file.size > MAX_BYTES) return NextResponse.json({ error: "Resume must be under 2 MB" }, { status: 400 });
-
-  const buf = Buffer.from(await file.arrayBuffer());
-  if (buf.subarray(0, 4).toString() !== "%PDF") {
-    return NextResponse.json({ error: "Resume must be a PDF file" }, { status: 400 });
+  let buf;
+  if (file !== null) {
+    if (typeof file === "string" || file.size > MAX_BYTES) {
+      return NextResponse.json({ error: "Upload a PDF under 2 MB" }, { status: 400 });
+    }
+    buf = Buffer.from(await file.arrayBuffer());
+    if (buf.subarray(0, 4).toString() !== "%PDF") {
+      return NextResponse.json({ error: "Resume must be a PDF file" }, { status: 400 });
+    }
   }
 
   const { data: duplicate } = await supabase.from("InternshipApplication")
@@ -53,12 +54,16 @@ export async function POST(req) {
   if (duplicate) return NextResponse.json({ error: "An application with this email already exists" }, { status: 409 });
 
   // Private storage (NOT under /public). Served only through an admin-protected route.
-  const dir = path.join(process.env.UPLOAD_DIR || path.join(process.cwd(), "uploads"), "resumes");
-  await mkdir(dir, { recursive: true });
-  const fileName = `${crypto.randomUUID()}.pdf`;
-  await writeFile(path.join(dir, fileName), buf);
-
-  await supabase.from("InternshipApplication").insert({ ...data, resumeUrl: `resumes/${fileName}` });
+  let resumeUrl = "";
+  if (buf) {
+    const dir = path.join(process.env.UPLOAD_DIR || path.join(process.cwd(), "uploads"), "resumes");
+    await mkdir(dir, { recursive: true });
+    const fileName = `${crypto.randomUUID()}.pdf`;
+    await writeFile(path.join(dir, fileName), buf);
+    resumeUrl = `resumes/${fileName}`;
+  }
+  const { error } = await supabase.from("InternshipApplication").insert({ ...data, resumeUrl });
+  if (error) return NextResponse.json({ error: "Application could not be saved" }, { status: 500 });
 
   const results = await Promise.allSettled([
     sendMail({ to: process.env.ADMIN_NOTIFY_EMAIL, replyTo: data.email, ...internshipAdminMail(data) }),

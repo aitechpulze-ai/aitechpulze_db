@@ -66,7 +66,7 @@ const cards = [
     title: "Internships",
     icon: IconGrad,
     color: "#00F0FF",
-    desc: "15 and 30-day structured internships in AI, web development, UI/UX and more. Real tasks, dedicated mentor, verifiable certificate.",
+    desc: "Online internships for 15 days (₹999) or 30 days (₹1,999) in AI, web development, UI/UX and more. Real tasks, dedicated mentor, verifiable certificate.",
     href: "/academy/internships",
     cta: "Apply Now",
     badge: "Free to Apply",
@@ -105,14 +105,14 @@ const cards = [
 ];
 
 const stats = [
-  { icon: IconUsers, value: "100+", label: "Students Trained" },
-  { icon: IconCert,  value: "80+",  label: "Certificates Issued" },
+  { icon: IconUsers, value: "Online", label: "Across Tamil Nadu" },
+  { icon: IconCert,  value: "Anytime", label: "Joining date" },
   { icon: IconZap,   value: "15",   label: "Days Min. Duration" },
   { icon: IconGrad,  value: "6",    label: "Domains Available" },
 ];
 
 const steps = [
-  { num: "01", title: "Apply Online", desc: "Fill the internship form with your details and upload your resume." },
+  { num: "01", title: "Apply Online", desc: "Fill the internship form with your details. A resume is optional." },
   { num: "02", title: "Get Reviewed", desc: "Our team reviews every application personally within 24–48 hours." },
   { num: "03", title: "Mentor Assigned", desc: "On approval, a dedicated mentor is assigned to guide your work." },
   { num: "04", title: "Earn Certificate", desc: "Complete tasks, get attendance marked, and receive your verifiable certificate." },

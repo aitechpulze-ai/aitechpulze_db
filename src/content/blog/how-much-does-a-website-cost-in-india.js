@@ -24,29 +24,24 @@ One of the most common questions we get from business owners is: *"How much does
 **1. Type of website**  
 A five-page brochure site costs far less than a multi-vendor e-commerce platform. Broadly:
 
-- **Basic business website** (5–8 pages, contact form, mobile-friendly): ₹9,999–₹25,000
-- **Growth website** (15+ pages, custom UI/UX, payment gateway): ₹14,999–₹60,000
-- **SaaS / ERP / e-commerce** (custom logic, database, dashboards): ₹75,000 and above
+- Landing page from ₹4,999
+- Business website from ₹9,999
+- E-commerce from ₹19,999
+- Web application from ₹24,999
+- CRM or ERP from ₹39,999
+- SaaS MVP from ₹49,999
 
-**2. Who builds it**  
-Freelancers are usually cheapest but carry delivery and quality risks. Agencies charge more but offer structured processes, dedicated support, and accountability.
+### What changes the estimate?
 
-**3. Ongoing costs**  
-Domain (₹800–₹1,500/year), hosting (₹2,000–₹10,000/year), SSL, and maintenance should all be budgeted separately.
+A small shop can start with a catalogue and a WhatsApp enquiry button. Add stock management, payment processing and delivery tracking and you will need to plan for more development and testing. List the steps a customer takes from finding a product to receiving it before requesting a quote.
 
-### What AiTechPulze Offers
+### What AiTechPulze offers
 
-Our Starter plan starts at ₹9,999 and includes 5 pages, basic SEO, and 1 month of support. Our Growth plan starts at ₹14,999 and covers up to 15 pages, custom UI/UX, payment gateway integration, and 3 months of post-launch support.
+Starter costs ₹9,999+ for five pages, a WhatsApp button, a contact form and basic SEO. Growth starts at ₹24,999 and Business at ₹49,999. Budget separately for domain and hosting charges. Maintenance starts at ₹1,999 per month.
 
-For AI tools, SaaS platforms, or ERP systems, we quote per project because complexity varies too much for a fixed price.
+We confirm the price after reviewing your features and timeline. Quotes are valid for 15 days. Pay 50% to start and 50% before launch.
 
-### Beware of Very Low Quotes
-
-A ₹3,000 website might seem like a bargain, but it usually means a template with minimal customisation, no SEO setup, and no support after delivery. The real cost shows up later when you need changes or when the site breaks.
-
-### Bottom Line
-
-Budget at least ₹10,000–₹15,000 for a professional business website that actually works for your goals. Need a specific quote? [Get in touch](/contact) — we'll give you a clear breakdown within 24 hours.
+[Estimate your project](/get-quote)
   `.trim(),
 };
 

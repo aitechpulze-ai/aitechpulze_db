@@ -142,9 +142,8 @@ li a {
   pointer-events: none;
 }
 
-/* Hidden elements */
-[hidden],
-[aria-hidden="true"] {
+/* aria-hidden excludes decorative content from assistive technology only. */
+[hidden] {
   display: none !important;
 }
 

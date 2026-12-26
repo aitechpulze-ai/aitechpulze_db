@@ -152,7 +152,7 @@ function CyberFileUpload({ resume, setResume, error, setErrors }) {
   return (
     <div className="flex flex-col gap-1.5">
       <label className="text-[11px] font-mono tracking-widest uppercase text-white/40">
-        Resume (PDF · max 2 MB) *
+        Resume (optional PDF · max 2 MB)
       </label>
       <motion.div
         whileHover={{ scale: 1.005 }}
@@ -234,7 +234,7 @@ function DurationPicker({ value, onChange, error }) {
         Duration *
       </label>
       <div className="grid grid-cols-2 gap-3">
-        {[{ label: "15 Days", value: "DAYS_15", desc: "Starter" }, { label: "30 Days", value: "DAYS_30", desc: "Full Track" }].map((opt) => (
+        {[{ label: "15 Days", value: "DAYS_15", desc: "₹999" }, { label: "30 Days", value: "DAYS_30", desc: "₹1,999 · Recommended" }].map((opt) => (
           <motion.button
             key={opt.value}
             type="button"
@@ -305,9 +305,8 @@ export default function InternshipForm() {
     if (form.college.trim().length < 2) errs.college = "Enter your college name";
     if (!form.domain) errs.domain = "Select a domain";
     if (!form.duration) errs.duration = "Select a duration";
-    if (!resume) errs.resume = "Please upload your resume (PDF, max 2 MB)";
-    else if (resume.type !== "application/pdf") errs.resume = "Resume must be a PDF file";
-    else if (resume.size > 2 * 1024 * 1024) errs.resume = "Resume must be under 2 MB";
+    if (resume && resume.type !== "application/pdf") errs.resume = "Resume must be a PDF file";
+    else if (resume && resume.size > 2 * 1024 * 1024) errs.resume = "Resume must be under 2 MB";
     return errs;
   }
 
@@ -321,7 +320,7 @@ export default function InternshipForm() {
 
     const fd = new FormData();
     Object.entries(form).forEach(([k, v]) => fd.append(k, v));
-    fd.append("resume", resume);
+    if (resume) fd.append("resume", resume);
 
     try {
       const res = await fetch("/api/internship/apply", { method: "POST", body: fd });

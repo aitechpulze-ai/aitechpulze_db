@@ -1,5 +1,41 @@
 export const work = [
   {
+    slug: "viorah",
+    name: "Viorah",
+    category: "Bridal & Luxury Brand",
+    url: "https://viorah.in",
+    image: "/images/viorah.webp",
+    summary: "Premium mehndi destination from Palladam celebrating bridal artistry, intricate detailing, and South India's finest henna traditions.",
+    problem: "Viorah needed a refined, trustworthy digital presence to showcase their intricate Arabic, Mandala, Traditional, Bridal, and Leg mehndi artistry while making pricing transparent (from ₹250 palm designs to ₹4,500 bridal looks) and bookings effortless for brides, families, and event planners across Tamil Nadu.",
+    solution: "We crafted a premium brand experience reflecting Viorah's vision — 'One Art. Many Hands. Timeless Beauty.' — combining elegant visual storytelling, clear service tiers, portfolio galleries, and direct booking inquiries tailored for bridal and festive celebrations.",
+    built: [
+      "Bridal & festive mehndi portfolio showcase across Arabic, Mandala, Traditional, and Leg designs",
+      "Transparent pricing display from ₹250 palm designs to ₹4,500 single-hand bridal looks",
+      "Brand storytelling highlighting Viorah's origin, vision, and mission from Palladam",
+      "Mobile-first responsive layout optimized for brides and event planners",
+      "Direct booking & enquiry flow for weddings, celebrations, and home visits",
+      "Professional learning & workshop highlight section"
+    ],
+    features: [
+      "Curated galleries for Bridal, Arabic, Mandala, Traditional & Leg mehndi",
+      "Transparent service pricing (₹250 – ₹4,500)",
+      "Fast, mobile-friendly browsing experience",
+      "Brand vision & mission storytelling",
+      "Easy WhatsApp / online booking integration",
+      "SEO-ready structure for Palladam & Tamil Nadu bridal searches"
+    ],
+    stack: ["Next.js", "React", "Tailwind CSS", "Framer Motion"],
+    techHighlights: [
+      "Luxury editorial layout balancing tradition and modern aesthetics",
+      "Optimized high-resolution photography delivery",
+      "Responsive mobile-first design for on-the-go brides",
+      "Clean, accessible typography and smooth micro-interactions"
+    ],
+    duration: "1 month",
+    team: "2 developers, 1 UI/UX designer",
+    year: "2026"
+  },
+  {
     slug: "pkroutex",
     name: "PKROUTEX",
     category: "Logistics & Supply Chain",
@@ -13,7 +49,7 @@ export const work = [
       "Fleet management dashboard - vehicle assignments, fuel tracking, maintenance schedules",
       "Driver mobile app - route navigation, proof of delivery, digital signatures",
       "Customer portal - track shipments, download invoices, manage addresses",
-      "Automated route optimization - reduces fuel costs by 20%",
+      "Automated route optimization",
       "SMS/Email notifications - delivery updates, ETA alerts"
     ],
     features: [
@@ -31,17 +67,6 @@ export const work = [
       "Microservices architecture for scalability",
       "Progressive Web App for driver mobile experience"
     ],
-    results: [
-      { metric: "40%", label: "Reduction in delivery times" },
-      { metric: "25%", label: "Cost savings on fuel" },
-      { metric: "98%", label: "On-time delivery rate" },
-      { metric: "5000+", label: "Shipments tracked monthly" }
-    ],
-    testimonial: {
-      quote: "AiTechPulze transformed our logistics operations. The real-time tracking and route optimization have significantly improved our efficiency and customer satisfaction.",
-      author: "Operations Manager, PKROUTEX",
-      role: "Logistics Operations"
-    },
     duration: "4 months",
     team: "3 developers, 1 designer, 1 QA",
     year: "2024"
@@ -65,7 +90,7 @@ export const work = [
     ],
     features: [
       "Browser-based design editor with live preview",
-      "Template library with 200+ pre-designed layouts",
+      "Template library with pre-designed layouts",
       "File upload with automatic bleed/trim area detection",
       "Dynamic pricing with quantity breaks and material options",
       "Customer approval workflow before printing",
@@ -78,17 +103,6 @@ export const work = [
       "Complex pricing rules engine with caching",
       "PDF generation for print-ready files"
     ],
-    results: [
-      { metric: "300%", label: "Increase in online orders" },
-      { metric: "60%", label: "Reduction in order processing time" },
-      { metric: "₹15L+", label: "Monthly revenue through platform" },
-      { metric: "2000+", label: "Registered customers" }
-    ],
-    testimonial: {
-      quote: "The custom design tool and automated pricing system have revolutionized our business. We can now serve customers 24/7 without manual intervention.",
-      author: "Founder, iPrintZone",
-      role: "Business Owner"
-    },
     duration: "5 months",
     team: "4 developers, 1 UI/UX designer, 1 QA",
     year: "2024"
@@ -125,17 +139,6 @@ export const work = [
       "Advanced caching strategy for product catalog",
       "Server-side rendering for SEO optimization"
     ],
-    results: [
-      { metric: "250%", label: "Increase in online sales" },
-      { metric: "45%", label: "Higher conversion rate with AR try-on" },
-      { metric: "₹25L+", label: "Average monthly revenue" },
-      { metric: "85%", label: "Customer satisfaction score" }
-    ],
-    testimonial: {
-      quote: "The platform beautifully showcases our jewellery collection. The virtual try-on feature has significantly improved customer confidence and reduced returns.",
-      author: "Founder, Adhvaya Jewellery",
-      role: "Luxury Retail"
-    },
     duration: "6 months",
     team: "4 developers, 2 designers, 1 QA",
     year: "2023"
@@ -172,17 +175,6 @@ export const work = [
       "Real-time notifications using WebSockets",
       "Automated daily backup system"
     ],
-    results: [
-      { metric: "70%", label: "Reduction in administrative work" },
-      { metric: "90%", label: "Decrease in billing errors" },
-      { metric: "50%", label: "Faster patient check-in process" },
-      { metric: "500+", label: "Patients managed daily" }
-    ],
-    testimonial: {
-      quote: "The HMS has transformed our operations completely. Patient data is now secure, easily accessible, and we've eliminated paper-based processes.",
-      author: "Hospital Administrator",
-      role: "Healthcare Administration"
-    },
     duration: "7 months",
     team: "5 developers, 1 designer, 1 healthcare consultant",
     year: "2023"
@@ -219,17 +211,6 @@ export const work = [
       "Excel import/export for bulk operations",
       "Role-based permissions system"
     ],
-    results: [
-      { metric: "80%", label: "Reduction in administrative overhead" },
-      { metric: "95%", label: "Student placement rate (vs 75% previous)" },
-      { metric: "40%", label: "Faster interview scheduling" },
-      { metric: "1200+", label: "Students using platform" }
-    ],
-    testimonial: {
-      quote: "The placement portal has streamlined our entire recruitment process. We can now handle multiple placement drives simultaneously without chaos.",
-      author: "Placement Officer",
-      role: "Educational Institution"
-    },
     duration: "4 months",
     team: "3 developers, 1 designer, 1 QA",
     year: "2024"
@@ -242,9 +223,9 @@ export const work = [
     image: "/images/leaf-disease-classifier.webp",
     summary: "AI-powered mobile app for farmers to detect plant diseases by taking leaf photos, with treatment recommendations and expert consultation.",
     problem: "Farmers were losing crops due to delayed disease identification and lack of access to agricultural experts. Traditional methods of disease diagnosis required physical visits from experts, which were time-consuming and expensive, especially in rural areas.",
-    solution: "We developed a mobile-first AI application using deep learning to identify plant diseases from leaf images. Farmers can take a photo of affected leaves, and the app provides instant disease identification with 92% accuracy, along with treatment recommendations, preventive measures, and connects them with agricultural experts via chat.",
+    solution: "We developed a mobile-first AI application using deep learning to identify plant diseases from leaf images. Farmers can take a photo of affected leaves, and the app provides instant disease identification, along with treatment recommendations, preventive measures, and connects them with agricultural experts via chat.",
     built: [
-      "Image classification - CNN model trained on 50,000+ leaf images, 38 disease categories",
+      "Image classification - CNN model trained on leaf images",
       "Mobile app - camera integration, offline mode, multilingual support (English, Tamil, Telugu, Hindi)",
       "Treatment database - organic/chemical solutions, dosage recommendations, application methods",
       "Expert consultation - in-app chat with agronomists, appointment booking",
@@ -253,7 +234,7 @@ export const work = [
     ],
     features: [
       "Instant disease detection using phone camera",
-      "92% accuracy across 38 disease types",
+      "Disease category prediction",
       "Offline mode for areas with poor connectivity",
       "Multilingual interface (4 languages)",
       "Treatment recommendations with local product availability",
@@ -266,17 +247,6 @@ export const work = [
       "Image preprocessing pipeline for varying lighting conditions",
       "Edge deployment for low-latency predictions"
     ],
-    results: [
-      { metric: "92%", label: "Disease detection accuracy" },
-      { metric: "15K+", label: "Farmers using the app" },
-      { metric: "30%", label: "Reduction in crop loss" },
-      { metric: "60%", label: "Faster disease identification vs traditional methods" }
-    ],
-    testimonial: {
-      quote: "This app is a game-changer for farmers. We can now identify diseases instantly and take action before losing our crops. The Tamil language support makes it very accessible.",
-      author: "Farmer Group Representative",
-      role: "Agriculture"
-    },
     duration: "6 months (including model training)",
     team: "2 ML engineers, 2 mobile developers, 1 agronomist consultant",
     year: "2024"
@@ -314,17 +284,6 @@ export const work = [
       "Real-time processing pipeline (30 FPS)",
       "HIPAA-compliant data handling"
     ],
-    results: [
-      { metric: "87%", label: "Stress detection accuracy" },
-      { metric: "40%", label: "Improvement in therapy outcomes" },
-      { metric: "200+", label: "Therapists using system" },
-      { metric: "5K+", label: "Monitoring sessions conducted" }
-    ],
-    testimonial: {
-      quote: "The AI stress detection provides valuable objective data that complements my clinical observations. It has significantly enhanced my ability to monitor and support my patients.",
-      author: "Clinical Psychologist",
-      role: "Mental Healthcare"
-    },
     duration: "8 months",
     team: "3 ML engineers, 2 full-stack developers, 1 clinical psychologist consultant",
     year: "2024"
@@ -348,7 +307,7 @@ export const work = [
     ],
     features: [
       "Real-time ASL gesture recognition",
-      "Support for 2000+ common ASL signs and phrases",
+      "Support for common ASL signs and phrases",
       "Continuous sign language understanding (not just isolated words)",
       "Animated 3D avatar for text-to-ASL translation",
       "Works offline after initial model download",
@@ -362,17 +321,6 @@ export const work = [
       "Edge deployment for low-latency inference",
       "Continuous model improvement via federated learning"
     ],
-    results: [
-      { metric: "89%", label: "Sign recognition accuracy" },
-      { metric: "10K+", label: "Active users" },
-      { metric: "75%", label: "Improvement in communication speed" },
-      { metric: "4.7/5", label: "User satisfaction rating" }
-    ],
-    testimonial: {
-      quote: "This app has given me independence. I can now communicate with anyone, anywhere, without needing an interpreter. It's truly life-changing technology.",
-      author: "Deaf Community Member",
-      role: "Accessibility Advocate"
-    },
     duration: "9 months",
     team: "3 ML engineers, 2 mobile developers, 1 3D animator, 1 ASL consultant",
     year: "2023"
@@ -397,6 +345,7 @@ export function getProjectBySlug(slug) {
 // All unique categories
 export const projectCategories = [
   "All",
+  "Bridal & Luxury Brand",
   "E-Commerce & Design",
   "Healthcare Management",
   "Education Technology",

@@ -29,14 +29,9 @@ export const industries = [
     technologies: ["Next.js", "Node.js", "PostgreSQL", "Google Maps API", "Redis", "WebSocket"],
     caseStudy: {
       client: "PKROUTEX",
-      result: "40% reduction in delivery times, 25% fuel cost savings",
       project: "pkroutex"
     },
-    stats: [
-      { value: "40%", label: "Faster Deliveries" },
-      { value: "25%", label: "Cost Reduction" },
-      { value: "5000+", label: "Monthly Shipments" }
-    ]
+    stats: []
   },
   {
     name: "Healthcare & Medical",
@@ -61,14 +56,9 @@ export const industries = [
     technologies: ["React", "Node.js", "PostgreSQL", "Python", "TensorFlow", "HIPAA-compliant infrastructure"],
     caseStudy: {
       client: "HCMC Health Centre",
-      result: "70% reduction in admin work, 90% fewer billing errors",
       project: "hcmc-health-centre"
     },
-    stats: [
-      { value: "70%", label: "Less Admin Work" },
-      { value: "90%", label: "Fewer Errors" },
-      { value: "500+", label: "Daily Patients" }
-    ]
+    stats: []
   },
   {
     name: "E-Commerce & Retail",
@@ -93,14 +83,9 @@ export const industries = [
     technologies: ["Next.js", "MongoDB", "Stripe", "Razorpay", "AWS S3", "Redis"],
     caseStudy: {
       client: "Adhvaya Jewellery",
-      result: "250% increase in sales, 45% higher conversion with AR",
       project: "adhvaya-jewellery"
     },
-    stats: [
-      { value: "250%", label: "Sales Growth" },
-      { value: "45%", label: "Higher Conversion" },
-      { value: "₹25L+", label: "Monthly Revenue" }
-    ]
+    stats: []
   },
   {
     name: "Education & EdTech",
@@ -125,14 +110,9 @@ export const industries = [
     technologies: ["Next.js", "Express.js", "PostgreSQL", "ML algorithms", "PDF generation"],
     caseStudy: {
       client: "Student Placement Portal",
-      result: "95% placement rate (vs 75%), 80% less admin work",
       project: "student-placement-portal"
     },
-    stats: [
-      { value: "95%", label: "Placement Rate" },
-      { value: "80%", label: "Admin Reduction" },
-      { value: "1200+", label: "Students" }
-    ]
+    stats: []
   },
   {
     name: "Finance & FinTech",
@@ -156,11 +136,7 @@ export const industries = [
     ],
     technologies: ["Next.js", "Node.js", "PostgreSQL", "Stripe", "Plaid API", "Encryption"],
     caseStudy: null,
-    stats: [
-      { value: "99.9%", label: "Uptime" },
-      { value: "PCI-DSS", label: "Compliant" },
-      { value: "<1s", label: "Transaction Time" }
-    ]
+    stats: []
   },
   {
     name: "Manufacturing & Industry",
@@ -184,11 +160,7 @@ export const industries = [
     ],
     technologies: ["React", "Node.js", "PostgreSQL", "Python", "Computer Vision", "IoT sensors"],
     caseStudy: null,
-    stats: [
-      { value: "35%", label: "Efficiency Gain" },
-      { value: "50%", label: "Less Downtime" },
-      { value: "Real-time", label: "Visibility" }
-    ]
+    stats: []
   },
   {
     name: "Printing & Design",
@@ -213,14 +185,9 @@ export const industries = [
     technologies: ["React", "Fabric.js", "MongoDB", "AWS S3", "PDF generation", "Canvas API"],
     caseStudy: {
       client: "iPrintZone",
-      result: "300% increase in orders, 60% faster processing",
       project: "iprintzone"
     },
-    stats: [
-      { value: "300%", label: "Order Growth" },
-      { value: "60%", label: "Faster Process" },
-      { value: "₹15L+", label: "Monthly Revenue" }
-    ]
+    stats: []
   },
   {
     name: "AgriTech & Farming",
@@ -245,14 +212,9 @@ export const industries = [
     technologies: ["TensorFlow", "React Native", "Python", "FastAPI", "Firebase", "Edge ML"],
     caseStudy: {
       client: "Plant Disease Detection AI",
-      result: "92% accuracy, 30% crop loss reduction, 15K+ farmers",
       project: "leaf-disease-classifier"
     },
-    stats: [
-      { value: "92%", label: "Detection Accuracy" },
-      { value: "30%", label: "Less Crop Loss" },
-      { value: "15K+", label: "Farmers Served" }
-    ]
+    stats: []
   }
 ];
 

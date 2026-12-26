@@ -15,7 +15,7 @@ const layout = (title, body) => `
   </div>
   <div style="background-color:#0a0a0a; padding:24px; text-align:center; border-top:1px solid rgba(255,0,60,0.3);">
     <p style="margin:0 0 8px; font-size:14px; color:#00f0ff; font-weight:600; letter-spacing:1px;">AITECHPULZE SOLUTIONS</p>
-    <p style="margin:0 0 8px; font-size:12px; color:#888;">Empowering the future with next-gen Artificial Intelligence.</p>
+    <p style="margin:0 0 8px; font-size:12px; color:#888;">Tiruppur &amp; Coimbatore, Tamil Nadu — serving clients across Tamil Nadu online.</p>
     <p style="margin:0; font-size:12px; color:#555;">
       <a href="mailto:info@aitechpulze.com" style="color:#ff003c; text-decoration:none; font-weight:bold;">info@aitechpulze.com</a> &nbsp;|&nbsp; 
       <a href="tel:+919585776088" style="color:#ff003c; text-decoration:none; font-weight:bold;">+91 95857 76088</a>
@@ -50,7 +50,7 @@ export const internshipClientMail = (d) => ({
   subject: "Internship application received | AiTechPulze",
   html: layout(
     `Thanks for applying, ${esc(d.name)}!`,
-    `<p>We received your application for the <b>${esc(d.domain)}</b> internship.</p>
+    `<p>We received your application for the <b>${esc(d.domain)}</b> internship.</p><p>Application is free. Pay only after acceptance. Your online programme costs ${d.duration === "DAYS_15" ? "₹999 for 15 days" : "₹1,999 for 30 days"} from your joining date.</p>
      <p>Our admin will review it and contact you. If approved, your portal login details will be emailed to you.</p>`
   ),
 });

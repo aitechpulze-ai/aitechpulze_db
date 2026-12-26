@@ -66,8 +66,8 @@ function ApplicationsTab({ applications: initial }) {
                   <Badge colour={statusColour[app.status]}>{app.status}</Badge>
                 </td>
                 <td className="px-3 py-2">
-                  <a href={`/api/admin/resume/${app.resumeUrl}`} target="_blank" rel="noopener noreferrer"
-                    className="text-[#00F0FF] hover:underline text-xs">View PDF</a>
+                  {app.resumeUrl ? <a href={`/api/admin/resume/${app.resumeUrl}`} target="_blank" rel="noopener noreferrer"
+                    className="text-[#00F0FF] hover:underline text-xs">View PDF</a> : "None"}
                 </td>
                 <td className="px-3 py-2">
                   <div className="flex gap-1 flex-wrap">

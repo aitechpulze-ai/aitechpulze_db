@@ -7,11 +7,11 @@ const cols = [
   {
     heading: "Services",
     links: [
-      { label: "Web & App Development", href: "/services/web-app-development" },
-      { label: "AI & Automation",        href: "/services/ai-automation" },
-      { label: "SaaS / ERP / CRM",       href: "/services/saas-erp-crm" },
-      { label: "UI/UX Design",           href: "/services/ui-ux-design" },
-      { label: "Cloud, DevOps & SEO",    href: "/services/cloud-devops-seo" },
+      { label: "Web & App Development", href: "/services/web-development" },
+      { label: "AI & Automation",        href: "/services/ai-chatbot-development" },
+      { label: "SaaS / ERP / CRM",       href: "/services/saas-development" },
+      { label: "Garment ERP",           href: "/textile-garment-software-tiruppur" },
+      { label: "Cloud, DevOps & SEO",    href: "/services/cloud-solutions" },
     ],
   },
   {
@@ -112,7 +112,7 @@ export default function Footer() {
           <div className="col-span-2">
             <PulseLogo />
             <p className="mt-4 text-sm leading-relaxed text-[#8b93b0] max-w-xs">
-              Building digital products. Delivering intelligent solutions. Empowering student innovation across India.
+              Tiruppur & Coimbatore, Tamil Nadu — serving clients across Tamil Nadu online.
             </p>
 
             {/* Contact quick links */}
@@ -193,9 +193,11 @@ export default function Footer() {
               © {new Date().getFullYear()} AiTechPulze. All rights reserved.
             </p>
             <span className="hidden sm:block w-1 h-1 rounded-full bg-white/15" />
-            <div className="hidden sm:flex items-center gap-2">
-              <Image src="/images/msme_logo.webp" alt="MSME Logo" width={60} height={20} className="object-contain opacity-70" />
-              <p className="text-xs font-mono text-white/20">{site.msme}</p>
+            <div className="flex items-center gap-2.5">
+              <div className="flex items-center justify-center rounded-md bg-white/95 px-1.5 py-0.5 shadow-sm">
+                <Image src="/images/msme_logo.webp" alt="MSME Registered Logo" width={56} height={24} className="h-6 w-auto object-contain" />
+              </div>
+              <p className="text-xs font-mono text-white/40">{site.msme}</p>
             </div>
           </div>
           <div className="flex items-center gap-5">

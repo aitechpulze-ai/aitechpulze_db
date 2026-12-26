@@ -17,7 +17,7 @@ export const services = [
     h1: "Build Intelligence Into Your Business",
     tagline: "Custom AI development services for intelligent automation, computer vision, NLP, generative AI and AI-powered business applications.",
     description: "We design and develop production-ready artificial intelligence solutions that transform complex business problems into intelligent, automated experiences. From computer vision and natural language processing to generative AI and AI agents, we build solutions around your real business requirements.",
-    price: "From ₹5,000",
+    price: "₹19,999+",
     slug: "ai-development",
     icon: <SvgIcon><path d="M12 2v2M2 12h2M20 12h2M12 20v2M16.24 7.76l1.42-1.42M6.34 17.66l1.42-1.42M16.24 16.24l1.42 1.42M6.34 6.34l1.42 1.42M9 12a3 3 0 1 0 6 0 3 3 0 1 0-6 0Z" /><path d="M15 4h4v4M5 4h4v4M15 20h4v-4M5 20h4v-4" /></SvgIcon>,
     intro: {
@@ -72,7 +72,7 @@ export const services = [
     h1: "Turn Data Into Predictive Intelligence",
     tagline: "Custom machine learning development for prediction, classification, forecasting, anomaly detection and intelligent decision systems.",
     description: "We develop machine learning solutions that identify patterns in data, predict outcomes and help organizations make more informed decisions.",
-    price: "From ₹3,000",
+    price: "₹19,999+",
     slug: "machine-learning",
     icon: <SvgIcon><path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 1.98-3A2.5 2.5 0 0 1 9.5 2Z" /><path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-1.98-3A2.5 2.5 0 0 0 14.5 2Z" /></SvgIcon>,
     intro: {
@@ -126,7 +126,7 @@ export const services = [
     h1: "Digital Experiences Built To Perform",
     tagline: "Modern web development services for responsive websites, React applications, dashboards, portals and scalable full-stack platforms.",
     description: "We build modern web experiences that combine strong design, responsive interfaces, scalable architecture and reliable backend systems.",
-    price: "From ₹3,000",
+    price: "₹9,999+",
     slug: "web-development",
     icon: <SvgIcon><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/><path d="M2 12h20"/></SvgIcon>,
     intro: {
@@ -178,7 +178,7 @@ export const services = [
     h1: "Apps Designed For Real-World Use",
     tagline: "Cross-platform mobile app development for iOS and Android with modern UI, backend integration and scalable application architecture.",
     description: "We build mobile applications that combine intuitive interfaces, reliable backend systems and practical functionality for real-world users.",
-    price: "From ₹1,500",
+    price: "₹39,999+",
     slug: "mobile-app-development",
     icon: <SvgIcon><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></SvgIcon>,
     intro: {
@@ -229,7 +229,7 @@ export const services = [
     h1: "From Idea To Scalable Product",
     tagline: "End-to-end SaaS development for multi-tenant platforms, subscriptions, dashboards, APIs and cloud-ready software products.",
     description: "We help turn software ideas into scalable SaaS products with modern architecture, secure authentication, subscription systems and cloud-ready infrastructure.",
-    price: "From ₹5,000",
+    price: "₹49,999+",
     slug: "saas-development",
     icon: <SvgIcon><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" /></SvgIcon>,
     intro: {
@@ -280,7 +280,7 @@ export const services = [
     h1: "Infrastructure Built To Scale",
     tagline: "Cloud deployment and infrastructure solutions for secure applications, automated delivery, containers, servers and scalable workloads.",
     description: "We help deploy, configure and modernize application infrastructure using cloud platforms, containers, automation and reliable deployment practices.",
-    price: "From ₹8,000",
+    price: "Request a quote",
     slug: "cloud-solutions",
     icon: <SvgIcon><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z" /><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z" /><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0" /><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /></SvgIcon>,
     intro: {
@@ -330,7 +330,7 @@ export const services = [
     h1: "Make Every Dataset Tell A Story",
     tagline: "Data analytics and business intelligence solutions that transform raw data into dashboards, KPIs and actionable business insights.",
     description: "We transform raw business data into understandable dashboards, meaningful metrics and analytical insights that support better decisions.",
-    price: "From ₹2,500",
+    price: "₹14,999+",
     slug: "data-analytics",
     icon: <SvgIcon><path d="M3 3v18h18" /><path d="m19 9-5 5-4-4-3 3" /></SvgIcon>,
     intro: {
@@ -381,7 +381,7 @@ export const services = [
     h1: "Software Built Around Your Business",
     tagline: "Custom software development for ERP, CRM, inventory, management systems, automation and business-specific workflows.",
     description: "Generic software does not always match the way a business operates. We design and develop custom software around your workflows, teams, data and operational requirements.",
-    price: "From ₹1,500",
+    price: "₹39,999+",
     slug: "custom-software",
     icon: <SvgIcon><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83M12 8a4 4 0 1 0 0 8 4 4 0 1 0 0-8Z" /></SvgIcon>,
     intro: {
@@ -432,7 +432,7 @@ export const services = [
     h1: "Modernize The Way Your Business Works",
     tagline: "Digital transformation services for legacy modernization, workflow automation, system integration, cloud migration and business process improvement.",
     description: "We help businesses move from disconnected legacy systems and manual processes toward connected, automated and scalable digital operations.",
-    price: "From ₹4,000",
+    price: "Request a quote",
     slug: "digital-transformation",
     icon: <SvgIcon><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /></SvgIcon>,
     intro: {

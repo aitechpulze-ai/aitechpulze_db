@@ -202,16 +202,7 @@ export default function AcademicHubClient({ projects, whatsapp }) {
             transition={{ delay: 0.1, duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="text-4xl sm:text-6xl font-bold text-white leading-tight tracking-tight"
           >
-            Projects That{" "}
-            <span
-              style={{
-                background: "linear-gradient(90deg,#2563EB,#7B2CBF,#00F0FF)",
-                WebkitBackgroundClip: "text",
-                WebkitTextFillColor: "transparent",
-              }}
-            >
-              Ship & Inspire
-            </span>
+            Final Year & IEEE Project Guidance in Tamil Nadu
           </motion.h1>
 
           <motion.p
@@ -220,8 +211,8 @@ export default function AcademicHubClient({ projects, whatsapp }) {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="mt-4 text-lg text-[#8b93b0] max-w-2xl mx-auto leading-relaxed"
           >
-            IEEE-grade projects, final year builds, and AI systems — all live, all real.
-            Mentored by the AiTechPulze team.
+            Final year & IEEE project guidance starts at ₹4,999. Choose a research paper, define a problem, build and test your prototype, and prepare for your viva with online mentor feedback.
+            <a className="block mt-5 text-cyan-300" href={`https://wa.me/${whatsapp}?text=Final%20year%20project%20guidance`}>Discuss your project on WhatsApp →</a>
           </motion.p>
         </div>
       </section>

@@ -8,7 +8,7 @@ export default function RefundPolicyPage() {
     <section className="py-16 px-4">
       <div className="max-w-3xl mx-auto prose prose-gray">
         <h1>Refund Policy</h1>
-        <p className="text-sm text-gray-400">Last updated: January 2025</p>
+        <p className="text-sm text-gray-400">Last updated: 24 December 2026</p>
 
         <h2>Project Cancellation</h2>
         <ul>
@@ -18,7 +18,7 @@ export default function RefundPolicyPage() {
         </ul>
 
         <h2>Internship Programme</h2>
-        <p>The internship programme is currently free to join. No payment is collected, so no refund applies.</p>
+        <p>Applications are free. Pay only after acceptance (₹999 for 15 days or ₹1,999 for 30 days). Ask for the applicable cancellation and refund terms in writing before paying. Include your application email and payment reference with any refund request.</p>
 
         <h2>How to Request a Refund</h2>
         <p>Email <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a> with your project details. We will respond within 3 business days.</p>

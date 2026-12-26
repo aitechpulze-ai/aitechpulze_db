@@ -8,14 +8,14 @@ export default function TermsPage() {
     <section className="py-16 px-4">
       <div className="max-w-3xl mx-auto prose prose-gray">
         <h1>Terms of Service</h1>
-        <p className="text-sm text-gray-400">Last updated: January 2025</p>
+        <p className="text-sm text-gray-400">Last updated: 24 December 2026</p>
         <p>By using AiTechPulze services or this website, you agree to these terms.</p>
 
         <h2>Services</h2>
         <p>AiTechPulze provides software development, AI/ML, design, cloud, and internship programme services. Specific deliverables and timelines are agreed in individual project contracts.</p>
 
         <h2>Payments</h2>
-        <p>Project pricing is provided via formal quote. Payment terms are specified in the project agreement. See our <a href="/refund-policy">Refund Policy</a> for cancellation terms.</p>
+        <p>Starting prices are estimates. Final quotes depend on features and timeline and are valid for 15 days. Pay 50% in advance to start and 50% before launch. See our <a href="/refund-policy">Refund Policy</a> for cancellation terms.</p>
 
         <h2>Intellectual Property</h2>
         <p>On full payment, the client receives ownership of the final deliverables. AiTechPulze retains ownership of proprietary tools, frameworks, and methodologies used in delivery.</p>

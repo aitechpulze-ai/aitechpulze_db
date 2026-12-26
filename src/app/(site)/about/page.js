@@ -124,20 +124,6 @@ export default function AboutPage() {
             <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
               A precision-engineered squad of AI engineers, product designers, and full-stack architects — building the next generation of digital infrastructure.
             </h2>
-            <div className="flex flex-wrap justify-center gap-8 mt-12">
-              <div className="text-center">
-                <div className="text-4xl font-bold text-[#00F0FF] mb-2">13</div>
-                <div className="text-[#8b93b0] text-sm tracking-wider uppercase font-semibold">OPERATORS</div>
-              </div>
-              <div className="text-center border-l border-white/10 pl-8">
-                <div className="text-4xl font-bold text-[#00F0FF] mb-2">6+</div>
-                <div className="text-[#8b93b0] text-sm tracking-wider uppercase font-semibold">DOMAINS</div>
-              </div>
-              <div className="text-center border-l border-white/10 pl-8">
-                <div className="text-4xl font-bold text-[#00F0FF] mb-2">10+</div>
-                <div className="text-[#8b93b0] text-sm tracking-wider uppercase font-semibold">PRODUCTS SHIPPED</div>
-              </div>
-            </div>
           </motion.div>
 
           <motion.div 
@@ -173,7 +159,6 @@ export default function AboutPage() {
                   <div className="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-[#00F0FF] to-transparent opacity-100 animate-scan transition-opacity duration-300"></div>
                   
                   {/* Tech Grid Background pattern */}
-                  <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-10 mix-blend-overlay pointer-events-none"></div>
 
                   {/* Top Header Row */}
                   <div className="flex justify-between items-center mb-6 relative z-10">

@@ -1,8 +1,7 @@
 export const site = {
   name: "AiTechPulze",
-  tagline: "We build websites, AI tools and software for growing businesses",
-  subtext:
-    "Founded in 2023 in Tamil Nadu, AiTechPulze is an MSME-registered IT startup that helps growing businesses launch faster with custom websites, AI automation, SaaS platforms, and mobile apps.",
+  tagline: "Websites, Apps & AI Tools for Startups and Businesses in Tamil Nadu",
+  subtext: "AiTechPulze helps startups and growing businesses launch fast — without hiring a full tech team. Based in Tiruppur & Coimbatore, delivering online across Tamil Nadu.",
   founded: 2023,
   msme: "UDYAM-TN-28-0216110",
   contact: {
@@ -10,13 +9,8 @@ export const site = {
     phone: "+91 95857 76088",
     whatsapp: "919585776088", // used for https://wa.me/<number>
     hours: "Mon–Sat 9AM–7PM IST",
-    location: "Tamil Nadu, India",
+    location: "Tiruppur & Coimbatore, Tamil Nadu",
   },
-  stats: [
-    { label: "Projects", value: "50+" },
-    { label: "Clients", value: "30+" },
-    { label: "Live Products", value: "3" },
-  ],
   social: {
     // TODO: fill real links; hide any that are empty
     linkedin: "",

@@ -6,7 +6,6 @@ export default function LoginPage() {
   return (
     <div className="min-h-screen flex items-center justify-center px-4 py-12 relative overflow-hidden bg-[#050B14]">
       {/* Grid Pattern Background */}
-      <div className="absolute inset-0 bg-[url('/images/noise.png')] opacity-10 mix-blend-overlay pointer-events-none"></div>
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-gradient-to-br from-[#00F0FF]/20 to-[#7B2CBF]/20 rounded-full blur-[100px] opacity-30"></div>
 
       <div className="w-full max-w-md relative z-10">

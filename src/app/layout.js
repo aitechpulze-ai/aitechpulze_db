@@ -1,5 +1,5 @@
 import { Inter, Space_Grotesk } from "next/font/google";
-import Preloader from "@/components/Preloader";
+
 import WebVitalsReporter from "@/components/WebVitalsReporter";
 import ParticleField from "@/components/ParticleField";
 import "./globals.css";
@@ -24,8 +24,7 @@ const grotesk = Space_Grotesk({
 export const viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
-  userScalable: false,
+
   themeColor: "#03040b",
 };
 
@@ -33,14 +32,14 @@ export const metadata = buildMetadata({
   keywords: [
     // Primary Core Services
     "AI development company Coimbatore",
-    "custom software development Tirupur",
+    "custom software development Tiruppur",
     "best web development agency Tamil Nadu",
     "mobile app development company India",
     "machine learning solutions Chennai",
     
     // Specialized Tech Keywords
     "SaaS application development India",
-    "chatbot development company Tirupur",
+    "chatbot development company Tiruppur",
     "React and Nextjs developers Tamil Nadu",
     "ERP and CRM software solutions Coimbatore",
     "cloud migration services India",
@@ -53,12 +52,12 @@ export const metadata = buildMetadata({
     "business workflow automation Coimbatore",
     
     // E-commerce & Web
-    "ecommerce website developers Tirupur",
+    "ecommerce website developers Tiruppur",
     "UI UX design agency Tamil Nadu",
     "SEO and digital marketing company Coimbatore",
     
     // Local / Intent-based (Near Me)
-    "IT company near me Tirupur",
+    "IT company near me Tiruppur",
     "top software company in Coimbatore",
     "best AI startups in Tamil Nadu",
     "freelance web developers Coimbatore",
@@ -68,7 +67,7 @@ export const metadata = buildMetadata({
     "online internships in Tamil Nadu",
     "paid online internships for engineering students",
     "software development internship Coimbatore",
-    "AI and machine learning internships Tirupur",
+    "AI and machine learning internships Tiruppur",
     "remote IT internships Tamil Nadu",
     "premium tech internships India",
     "React Nextjs online training internship",
@@ -80,7 +79,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${inter.variable} ${grotesk.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col overflow-x-hidden w-full max-w-[100vw]">
-        <Preloader />
+
         <ParticleField />
         <WebVitalsReporter />
         <script

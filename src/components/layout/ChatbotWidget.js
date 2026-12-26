@@ -67,7 +67,7 @@ export default function ChatbotWidget() {
     ];
 
     return (
-      <div className="fixed bottom-6 right-6 z-50 flex flex-col items-end">
+      <div className="fixed bottom-3 right-3 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end">
         <AnimatePresence>
           {isOpen && (
             <motion.div
@@ -75,7 +75,7 @@ export default function ChatbotWidget() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 20, scale: 0.95 }}
               transition={{ type: "spring", stiffness: 300, damping: 25 }}
-              className="mb-4 w-[340px] sm:w-[380px] h-[500px] max-h-[70vh] bg-[#060713]/95 backdrop-blur-2xl border border-[#00F0FF]/30 rounded-2xl shadow-[0_8px_40px_rgba(0,0,0,0.6),_0_0_20px_rgba(0,240,255,0.15)] flex flex-col overflow-hidden"
+              className="mb-4 w-[min(340px,calc(100vw-24px))] sm:w-[380px] h-[500px] max-h-[70vh] bg-[#060713]/95 backdrop-blur-2xl border border-[#00F0FF]/30 rounded-2xl shadow-[0_8px_40px_rgba(0,0,0,0.6),_0_0_20px_rgba(0,240,255,0.15)] flex flex-col overflow-hidden"
             >
               {/* Header */}
               <div className="p-4 border-b border-white/10 bg-gradient-to-r from-[#7B2CBF]/20 to-[#00F0FF]/20 flex items-center justify-between">
@@ -90,7 +90,7 @@ export default function ChatbotWidget() {
                     </p>
                   </div>
                 </div>
-                <button onClick={() => setIsOpen(false)} className="text-white/60 hover:text-white p-1 transition-colors">
+                <button aria-label="Close conversation" onClick={() => setIsOpen(false)} className="text-white/60 hover:text-white p-1 transition-colors">
                   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
                 </button>
               </div>
@@ -177,7 +177,7 @@ export default function ChatbotWidget() {
                   className="flex-1 bg-white/5 border border-white/10 rounded-xl px-4 py-2.5 text-sm text-white placeholder-white/40 focus:outline-none focus:border-[#00F0FF]/50 focus:ring-1 focus:ring-[#00F0FF]/50 transition-all"
                 />
                 <button 
-                  type="submit" 
+                  type="submit" aria-label="Send message"
                   disabled={!input.trim() || isLoading}
                   className="bg-[#2563EB] hover:bg-[#1d4ed8] text-white p-2.5 rounded-xl disabled:opacity-50 disabled:cursor-not-allowed transition-colors flex items-center justify-center"
                 >
@@ -190,10 +190,12 @@ export default function ChatbotWidget() {
       </AnimatePresence>
 
       <motion.button
+        aria-label={isOpen ? "Close chat" : "Open chat"}
+        aria-expanded={isOpen}
         onClick={() => setIsOpen(!isOpen)}
         whileHover={{ scale: 1.05 }}
         whileTap={{ scale: 0.95 }}
-        className={`w-14 h-14 rounded-full flex items-center justify-center shadow-[0_0_30px_rgba(0,240,255,0.4)] border border-[#00F0FF]/30 transition-colors ${isOpen ? 'bg-[#060713] text-white' : 'bg-gradient-to-tr from-[#2563EB] to-[#00F0FF] text-white'}`}
+        className={`w-11 h-11 sm:w-14 sm:h-14 rounded-full flex items-center justify-center shadow-[0_0_30px_rgba(0,240,255,0.4)] border border-[#00F0FF]/30 transition-colors ${isOpen ? 'bg-[#060713] text-white' : 'bg-gradient-to-tr from-[#2563EB] to-[#00F0FF] text-white'}`}
       >
         {isOpen ? (
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><path d="M18 6 6 18M6 6l12 12"/></svg>
