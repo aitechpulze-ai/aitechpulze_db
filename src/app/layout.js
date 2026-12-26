@@ -1,4 +1,5 @@
 import { Inter, Space_Grotesk } from "next/font/google";
+import Script from "next/script";
 
 import WebVitalsReporter from "@/components/WebVitalsReporter";
 import ParticleField from "@/components/ParticleField";
@@ -91,25 +92,23 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
         
-        {/* Google Analytics - Only loads if NEXT_PUBLIC_GA_ID is set in .env */}
+        {/* Google Analytics - Lazy-loaded after page load to keep TBT near 0 */}
         {process.env.NEXT_PUBLIC_GA_ID && (
           <>
-            <script 
-              async 
+            <Script
               src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_ID}`}
+              strategy="lazyOnload"
             />
-            <script
-              dangerouslySetInnerHTML={{
-                __html: `
-                  window.dataLayer = window.dataLayer || [];
-                  function gtag(){dataLayer.push(arguments);}
-                  gtag('js', new Date());
-                  gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}', {
-                    page_path: window.location.pathname,
-                  });
-                `
-              }}
-            />
+            <Script id="google-analytics" strategy="lazyOnload">
+              {`
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', '${process.env.NEXT_PUBLIC_GA_ID}', {
+                  page_path: window.location.pathname,
+                });
+              `}
+            </Script>
           </>
         )}
 

@@ -1,14 +1,30 @@
 "use client";
 
 import Script from "next/script";
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export default function GoogleReviews() {
   const container = useRef(null);
+  const [shouldLoad, setShouldLoad] = useState(false);
   const [failed, setFailed] = useState(false);
 
+  useEffect(() => {
+    const el = container.current;
+    if (!el || shouldLoad) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setShouldLoad(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "300px" }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [shouldLoad]);
+
   function mountReviews() {
-    // The bundle scans the DOM once. Client-side navigation creates a new container.
     const widget = container.current;
     if (!widget) return;
     if (!widget.hasChildNodes()) {
@@ -19,7 +35,6 @@ export default function GoogleReviews() {
       window.initializeFeaturableWidget(widget);
     }
 
-    // Featurable keeps the failed image beside the initial in its shadow DOM.
     const root = widget.querySelector(".shadow-wrapper")?.shadowRoot;
     if (!root || root.getElementById("review-avatar-fit")) return;
     const style = document.createElement("style");
@@ -50,15 +65,21 @@ export default function GoogleReviews() {
         id="featurable-a76f709e-a0f3-4551-bf72-83e26732187b"
         data-featurable-async=""
       />
-      <Script
-        src="https://featurable.com/assets/bundle.js"
-        strategy="afterInteractive"
-        charSet="UTF-8"
-        onLoad={mountReviews}
-        onReady={mountReviews}
-        onError={() => setFailed(true)}
-      />
-      {failed && <p role="status" className="text-center text-sm text-slate-400">Google reviews are temporarily unavailable.</p>}
+      {shouldLoad && (
+        <Script
+          src="https://featurable.com/assets/bundle.js"
+          strategy="lazyOnload"
+          charSet="UTF-8"
+          onLoad={mountReviews}
+          onReady={mountReviews}
+          onError={() => setFailed(true)}
+        />
+      )}
+      {failed && (
+        <p role="status" className="text-center text-sm text-slate-400">
+          Google reviews are temporarily unavailable.
+        </p>
+      )}
     </div>
   );
 }
