@@ -528,7 +528,7 @@ export default function InternshipForm() {
       </motion.button>
 
       <p className="text-center text-[11px] font-mono text-white/20 tracking-wider">
-        ENCRYPTED · SECURE · FREE TO APPLY
+        FREE TO APPLY · RESUME OPTIONAL · SSL SECURED
       </p>
     </form>
   );

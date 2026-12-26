@@ -191,7 +191,7 @@ export default function AcademyClient({ whatsapp }) {
             transition={{ delay: 0.2, duration: 0.6 }}
             className="mt-5 text-lg text-[#8b93b0] max-w-2xl mx-auto leading-relaxed"
           >
-            Internships, project mentorship, and career opportunities — all in one place.
+            Internships, project mentorship, and hands-on learning — all in one place.
             Built for students who want to work on real things.
           </motion.p>
 
@@ -392,7 +392,7 @@ export default function AcademyClient({ whatsapp }) {
             <p className="text-[11px] font-mono tracking-[0.3em] uppercase text-[#7B2CBF]/60 mb-3">Questions?</p>
             <h2 className="text-2xl font-bold text-white mb-2">Talk to Us on WhatsApp</h2>
             <p className="text-[#8b93b0] text-sm mb-8 max-w-md mx-auto">
-              We reply during business hours. Ask about internships, projects, or open roles.
+              We reply during business hours. Ask about internships or student projects.
             </p>
 
             <motion.a

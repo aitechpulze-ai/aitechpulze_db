@@ -1,7 +1,7 @@
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Industries We Transform | AI Solutions Across 8+ Sectors",
+  title: "Industries We Serve | AI & Software Solutions",
   description: "Deep domain expertise in Logistics, Healthcare, E-Commerce, Education, Finance, Manufacturing, Printing, and Agriculture. AI-powered solutions that solve industry-specific challenges with measurable business outcomes.",
   path: "/industries",
   keywords: [

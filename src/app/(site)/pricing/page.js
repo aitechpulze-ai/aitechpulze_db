@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Page, panel, heading, Contact } from "@/components/Market";
 import { terms } from "@/content/offers";
 import { buildMetadata } from "@/lib/seo";
@@ -7,6 +8,45 @@ export const metadata = buildMetadata({
   description: "Compare project estimates, from ₹4,999 landing pages to ₹49,999 SaaS MVPs. Get an online quote for your business.",
   path: "/pricing"
 });
+
+const plans = [
+  {
+    name: "Starter",
+    price: "9,999",
+    summary: "Ideal for local businesses and personal brands.",
+    features: [
+      "Up to 5 responsive pages",
+      "WhatsApp lead button & contact form",
+      "Basic on-page SEO setup",
+      "Mobile speed optimization",
+    ],
+    cta: "Get Starter Quote",
+  },
+  {
+    name: "Growth",
+    price: "24,999",
+    summary: "For growing teams needing portals or web apps.",
+    features: [
+      "Custom web app or customer portal",
+      "Admin dashboard & database setup",
+      "API / payment gateway integration",
+      "Weekly WhatsApp progress updates",
+    ],
+    cta: "Discuss Growth Plan",
+  },
+  {
+    name: "Business",
+    price: "49,999",
+    summary: "Full SaaS MVP or custom product build.",
+    features: [
+      "End-to-end SaaS MVP architecture",
+      "Authentication, roles & core workflows",
+      "Production deployment & setup",
+      "Post-launch handover & support",
+    ],
+    cta: "Plan Business Build",
+  },
+];
 
 const prices = [
   ["Landing page","4,999"], ["Business website","9,999"], ["E-commerce","19,999"],
@@ -18,13 +58,22 @@ const prices = [
 export default function Pricing() {
   return <Page title="Project pricing" intro={terms}>
     <div className="grid md:grid-cols-3 gap-5">
-      {[["Starter","9,999","5 pages, WhatsApp button, contact form and basic SEO."],
-        ["Growth","24,999","Discuss your web app, customer portal or dashboard."],
-        ["Business","49,999","Plan a SaaS MVP or a full build with deployment."]].map(([name,price,body]) =>
-        <section key={name} className={panel}>
-          <h2 className="text-cyan-300 font-semibold">{name}</h2>
-          <p className="text-3xl font-bold text-white my-4">₹{price}+</p>{body}
-        </section>)}
+      {plans.map((plan) => (
+        <section key={plan.name} className={panel + " flex flex-col"}>
+          <h2 className="text-cyan-300 font-semibold">{plan.name}</h2>
+          <p className="text-3xl font-bold text-white my-4">₹{plan.price}+</p>
+          <p className="text-sm text-white/75 mb-4">{plan.summary}</p>
+          <ul className="space-y-2 text-sm text-white/80 list-disc pl-5 mb-6 flex-1">
+            {plan.features.map((item) => <li key={item}>{item}</li>)}
+          </ul>
+          <Link
+            href={`/get-quote?plan=${encodeURIComponent(plan.name)}`}
+            className="inline-flex items-center justify-center rounded-xl px-4 py-2.5 text-sm font-semibold text-white border border-cyan-400/30 bg-cyan-500/10 hover:bg-cyan-500/20 transition-colors"
+          >
+            {plan.cta} →
+          </Link>
+        </section>
+      ))}
     </div>
     <section>
       <h2 className={heading}>Starting prices by service</h2>

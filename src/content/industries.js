@@ -53,7 +53,7 @@ export const industries = [
       "Patient portal for medical history access",
       "AI stress detection for mental health monitoring"
     ],
-    technologies: ["React", "Node.js", "PostgreSQL", "Python", "TensorFlow", "HIPAA-compliant infrastructure"],
+    technologies: ["React", "Node.js", "PostgreSQL", "Python", "TensorFlow", "Security-focused infrastructure"],
     caseStudy: {
       client: "HCMC Health Centre",
       project: "hcmc-health-centre"

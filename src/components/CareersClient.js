@@ -260,7 +260,7 @@ export default function CareersClient({ whatsapp }) {
               transition={{ duration: 1.5, repeat: Infinity }}
             />
             <span className="text-[11px] font-mono text-[#00F0FF] tracking-widest uppercase">
-              We&apos;re Hiring
+              Talent Pool
             </span>
           </motion.div>
 
@@ -300,9 +300,9 @@ export default function CareersClient({ whatsapp }) {
             className="mt-10 inline-flex items-center gap-6 px-6 py-3 rounded-2xl border border-white/8 bg-white/3"
           >
             {[
-              { value: `${openings.length}`, label: "Open Roles" },
-              { value: `${interns.length}`, label: "Internships" },
-              { value: `${fulltime.length}`, label: "Full-time" },
+              { value: "0", label: "Open Roles" },
+              { value: "Open", label: "Internships" },
+              { value: "Remote", label: "Work Mode" },
             ].map((s, i) => (
               <div key={i} className="text-center">
                 <p className="text-xl font-bold text-white">{s.value}</p>
@@ -337,49 +337,45 @@ export default function CareersClient({ whatsapp }) {
         </div>
       </section>
 
-      {/* ── INTERNSHIPS ── */}
-      <section className="px-4 pb-12">
-        <div className="max-w-4xl mx-auto">
-          <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            viewport={{ once: true }}
-            className="flex items-center gap-3 mb-6"
-          >
-            <span className="text-[11px] font-mono tracking-[0.3em] uppercase text-[#7B2CBF]/70">
-              Internships
-            </span>
-            <div className="flex-1 h-[1px] bg-white/5" />
-            <span className="text-[11px] font-mono text-white/20">{interns.length} open</span>
-          </motion.div>
-          <div className="space-y-4">
-            {interns.map((job, i) => (
-              <JobCard key={job.title} job={job} index={i} whatsapp={whatsapp} />
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── FULL-TIME ── */}
+      {/* ── OPENINGS STATUS ── */}
       <section className="px-4 pb-24">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-3xl mx-auto">
           <motion.div
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
+            variants={fadeUp}
+            initial="hidden"
+            whileInView="show"
             viewport={{ once: true }}
-            className="flex items-center gap-3 mb-6"
+            custom={0}
+            className="rounded-2xl border border-white/10 bg-white/[0.03] p-8 sm:p-10 text-center"
           >
-            <span className="text-[11px] font-mono tracking-[0.3em] uppercase text-green-500/70">
-              Full-time
-            </span>
-            <div className="flex-1 h-[1px] bg-white/5" />
-            <span className="text-[11px] font-mono text-white/20">{fulltime.length} open</span>
+            <h2 className="text-2xl font-bold text-white mb-3">
+              No Open Full-Time Roles Right Now
+            </h2>
+            <p className="text-sm text-[#8b93b0] max-w-xl mx-auto leading-relaxed mb-6">
+              We don&apos;t have active job openings at the moment. If you&apos;re a student looking for
+              hands-on experience, our mentored internship program is open. You can also drop your
+              profile on WhatsApp for future roles.
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-3">
+              <a
+                href="/academy/internships"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold text-white transition-all hover:scale-105"
+                style={{ background: "linear-gradient(135deg,#7B2CBF,#2563EB)" }}
+              >
+                Explore Internships
+                <IconArrow />
+              </a>
+              <a
+                href={`https://wa.me/${whatsapp}?text=Hi%2C%20I%27d%20like%20to%20share%20my%20profile%20for%20future%20opportunities`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold text-white border border-white/15 bg-white/5 hover:bg-white/10 transition-all"
+              >
+                <IconWhatsApp />
+                Join Talent Pool
+              </a>
+            </div>
           </motion.div>
-          <div className="space-y-4">
-            {fulltime.map((job, i) => (
-              <JobCard key={job.title} job={job} index={i + interns.length} whatsapp={whatsapp} />
-            ))}
-          </div>
         </div>
       </section>
     </>

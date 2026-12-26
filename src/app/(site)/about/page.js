@@ -56,7 +56,7 @@ export default function AboutPage() {
               Engineering the <span className="text-[#00F0FF]">Future</span>
             </h1>
             <p className="text-xl md:text-2xl text-[#8b93b0] mb-8 leading-relaxed max-w-3xl mx-auto">
-              AiTechPulze is a premium digital agency specializing in AI, enterprise software, and cloud infrastructure. We transform complex challenges into elegant technological solutions.
+              AiTechPulze is a software &amp; AI development studio in Tamil Nadu building custom web apps, AI solutions, and practical automation for businesses and startups.
             </p>
           </motion.div>
         </div>
@@ -88,7 +88,7 @@ export default function AboutPage() {
             </div>
             <h2 className="text-2xl font-bold text-white mb-3">Our Vision</h2>
             <p className="text-[#8b93b0] leading-relaxed text-base">
-              To be the globally recognized vanguard of technological innovation, where ambitious ideas converge with flawless execution to shape the intelligent software of tomorrow.
+              To be a trusted engineering partner for ambitious businesses and students, delivering clean, reliable software that solves real-world problems.
             </p>
           </motion.div>
         </div>
@@ -213,7 +213,7 @@ export default function AboutPage() {
                       <svg className="w-4 h-4 mr-2 text-[#00F0FF] transition-colors" fill="currentColor" viewBox="0 0 24 24">
                         <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
                       </svg>
-                      INITIALIZE CONNECTION
+                      CONNECT ON LINKEDIN
                     </a>
                   </div>
 

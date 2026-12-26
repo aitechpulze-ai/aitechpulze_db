@@ -170,7 +170,7 @@ export const work = [
     ],
     stack: ["Next.js", "Node.js", "PostgreSQL", "Redis", "PDF generation", "SMS API"],
     techHighlights: [
-      "HIPAA-compliant data encryption",
+      "Encrypted data handling and access controls",
       "Offline-capable PWA for rural areas with poor connectivity",
       "Real-time notifications using WebSockets",
       "Automated daily backup system"
@@ -282,7 +282,7 @@ export const work = [
       "rPPG algorithm for contactless heart rate detection",
       "Multi-modal fusion using attention mechanisms",
       "Real-time processing pipeline (30 FPS)",
-      "HIPAA-compliant data handling"
+      "Privacy-focused data handling"
     ],
     duration: "8 months",
     team: "3 ML engineers, 2 full-stack developers, 1 clinical psychologist consultant",

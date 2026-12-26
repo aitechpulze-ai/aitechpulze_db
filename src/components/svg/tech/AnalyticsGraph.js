@@ -145,7 +145,7 @@ export default function AnalyticsGraph({ className = "", size = 400 }) {
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 1.5 }}
         >
-          2,847
+          Live
         </motion.text>
       </g>
     </svg>
