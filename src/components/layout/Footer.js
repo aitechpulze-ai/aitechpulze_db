@@ -105,7 +105,7 @@ export default function Footer() {
         style={{ background: "radial-gradient(circle,#7B2CBF,transparent 70%)" }}
       />
 
-      <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-16 pb-8">
+      <div className="relative max-w-7xl mx-auto px-6 lg:px-8 pt-16 pb-24">
         {/* Main grid */}
         <div className="grid grid-cols-2 lg:grid-cols-6 gap-10 lg:gap-12 mb-14">
           {/* Brand col */}

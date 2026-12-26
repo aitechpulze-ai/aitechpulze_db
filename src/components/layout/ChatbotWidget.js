@@ -67,7 +67,7 @@ export default function ChatbotWidget() {
     ];
 
     return (
-      <div className="fixed bottom-3 right-3 sm:bottom-6 sm:right-6 z-50 flex flex-col items-end">
+      <div className="fixed bottom-5 right-5 z-[60] flex flex-col items-end">
         <AnimatePresence>
           {isOpen && (
             <motion.div
@@ -75,7 +75,7 @@ export default function ChatbotWidget() {
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, y: 20, scale: 0.95 }}
               transition={{ type: "spring", stiffness: 300, damping: 25 }}
-              className="mb-4 w-[min(340px,calc(100vw-24px))] sm:w-[380px] h-[500px] max-h-[70vh] bg-[#060713]/95 backdrop-blur-2xl border border-[#00F0FF]/30 rounded-2xl shadow-[0_8px_40px_rgba(0,0,0,0.6),_0_0_20px_rgba(0,240,255,0.15)] flex flex-col overflow-hidden"
+              className="mb-4 w-[min(340px,calc(100vw-24px))] sm:w-[380px] h-[500px] max-h-[calc(100dvh-170px)] bg-[#060713]/95 backdrop-blur-2xl border border-[#00F0FF]/30 rounded-2xl shadow-[0_8px_40px_rgba(0,0,0,0.6),_0_0_20px_rgba(0,240,255,0.15)] flex flex-col overflow-hidden"
             >
               {/* Header */}
               <div className="p-4 border-b border-white/10 bg-gradient-to-r from-[#7B2CBF]/20 to-[#00F0FF]/20 flex items-center justify-between">

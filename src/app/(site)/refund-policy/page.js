@@ -18,7 +18,7 @@ export default function RefundPolicyPage() {
         </ul>
 
         <h2>Internship Programme</h2>
-        <p>Applications are free. Pay only after acceptance (₹999 for 15 days or ₹1,999 for 30 days). Ask for the applicable cancellation and refund terms in writing before paying. Include your application email and payment reference with any refund request.</p>
+        <p>Applications are free. Pay only after acceptance by UPI (₹999 for 15 days or ₹1,999 for 30 days). If AiTechPulze does not provide your certificate after successful completion of the internship, you are eligible for a 100% refund of the fee paid. Email <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a> with your application email and UPI payment reference to request a refund.</p>
 
         <h2>How to Request a Refund</h2>
         <p>Email <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a> with your project details. We will respond within 3 business days.</p>

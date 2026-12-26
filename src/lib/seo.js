@@ -1,6 +1,6 @@
 export const SITE = {
   name: "AiTechPulze",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://aitechpulze.com").replace("://www.aitechpulze.com", "://aitechpulze.com").replace(/\/$/, ""),
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.aitechpulze.com").replace("://aitechpulze.com", "://www.aitechpulze.com").replace(/\/$/, ""),
   description:
     "Based in Tiruppur & Coimbatore, AiTechPulze builds websites, apps and AI tools online for startups and businesses across Tamil Nadu with weekly WhatsApp updates.",
 };

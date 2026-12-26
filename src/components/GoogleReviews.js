@@ -44,12 +44,14 @@ export default function GoogleReviews() {
   }
 
   return (
-    <>
+    <div className="min-h-[420px] sm:min-h-[380px] rounded-2xl">
       <div
         ref={container}
         id="featurable-a76f709e-a0f3-4551-bf72-83e26732187b"
         data-featurable-async=""
-      />
+      >
+        <p className="py-12 text-center text-sm text-slate-400">Loading Google reviews…</p>
+      </div>
       <Script
         src="https://featurable.com/assets/bundle.js"
         strategy="lazyOnload"
@@ -58,7 +60,7 @@ export default function GoogleReviews() {
         onReady={mountReviews}
         onError={() => setFailed(true)}
       />
-      {failed && <p role="status">Google reviews are temporarily unavailable.</p>}
-    </>
+      {failed && <p role="status" className="text-center text-sm text-slate-400">Google reviews are temporarily unavailable.</p>}
+    </div>
   );
 }
