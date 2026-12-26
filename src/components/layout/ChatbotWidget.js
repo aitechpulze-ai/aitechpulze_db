@@ -18,7 +18,7 @@ export default function ChatbotWidget() {
   };
 
   useEffect(() => {
-    scrollToBottom();
+    if (messages.length > 1) scrollToBottom();
   }, [messages, isOpen]);
 
     const handleQuickReply = (text) => {
