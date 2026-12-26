@@ -239,10 +239,44 @@ export default function NewQuotePage() {
           {step === 1 && (
             <div className="p-8">
               <h2 className="text-2xl font-bold text-white mb-6">Step 1: Your Information</h2>
-              <fieldset className="mb-6"><legend className="mb-3">Who is this for?</legend>
-                {["Student","Startup","Business"].map(type => <label key={type} className="inline-flex gap-2 mr-5 py-2 cursor-pointer">
-                  <input type="radio" name="audience" checked={formData.audience === type} onChange={() => setFormData({...formData, audience:type})} />{type}
-                </label>)}
+              <fieldset className="mb-7">
+                <legend className="mb-3 text-sm font-medium text-white/80">Who is this for?</legend>
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+                  {[
+                    ["Student", "Projects & Internships"],
+                    ["Startup", "MVP & Launch"],
+                    ["Business", "Websites & ERP"],
+                  ].map(([type, sub]) => {
+                    const active = formData.audience === type;
+                    return (
+                      <label
+                        key={type}
+                        className={`flex cursor-pointer flex-col rounded-xl border-2 px-4 py-3.5 transition-all ${
+                          active
+                            ? "border-[#00F0FF] bg-[#00F0FF]/10 shadow-[0_0_20px_rgba(0,240,255,0.12)]"
+                            : "border-white/10 bg-white/[0.02] hover:border-white/25"
+                        }`}
+                      >
+                        <input
+                          type="radio"
+                          name="audience"
+                          className="sr-only"
+                          checked={active}
+                          onChange={() => setFormData({ ...formData, audience: type })}
+                        />
+                        <div className="flex items-center justify-between">
+                          <span className={`font-semibold ${active ? "text-cyan-200" : "text-white"}`}>{type}</span>
+                          <span
+                            className={`h-4 w-4 rounded-full border-2 transition-colors ${
+                              active ? "border-[#00F0FF] bg-[#00F0FF]" : "border-white/30"
+                            }`}
+                          />
+                        </div>
+                        <span className="mt-1 text-xs text-slate-400">{sub}</span>
+                      </label>
+                    );
+                  })}
+                </div>
               </fieldset>
               <div className="space-y-5">
                 <div>
@@ -381,7 +415,18 @@ export default function NewQuotePage() {
             <div className="p-8">
               <h2 className="text-2xl font-bold text-white mb-6">Step 4: Review & Submit</h2>
               {submitError && <p role="alert" className="text-red-300">{submitError}</p>}
-              <p className="mb-4">{selectedFeatures.map(f => f.name + (f.id === "api" ? " × " + formData.apiCount : "")).join(" · ")}</p>
+              <div className="mb-4 space-y-1 text-sm">
+                <p className="text-white">
+                  <strong className="text-cyan-300">Selected add-ons ({paidCount}):</strong>{" "}
+                  {selectedFeatures
+                    .filter((f) => f.price > 0)
+                    .map((f) => f.name + (f.id === "api" ? " × " + formData.apiCount : ""))
+                    .join(" · ") || "None"}
+                </p>
+                <p className="text-slate-400">
+                  <strong className="text-slate-200">Included free:</strong> Mobile Responsive, Basic SEO
+                </p>
+              </div>
               <p className="mb-6 text-slate-300">Estimated starting price. Final quote depends on features and timeline. 50% advance to start, 50% before launch. Quote valid for 15 days.</p>
               
               <div className="bg-[#03040B] rounded-xl p-6 border border-white/15 mb-6">

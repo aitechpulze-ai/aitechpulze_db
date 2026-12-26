@@ -44,19 +44,17 @@ export default function GoogleReviews() {
   }
 
   return (
-    <div className="min-h-[420px] sm:min-h-[380px] rounded-2xl">
+    <div className="min-h-[380px] rounded-2xl">
       <div
         ref={container}
         id="featurable-a76f709e-a0f3-4551-bf72-83e26732187b"
         data-featurable-async=""
-      >
-        <p className="py-12 text-center text-sm text-slate-400">Loading Google reviews…</p>
-      </div>
+      />
       <Script
         src="https://featurable.com/assets/bundle.js"
-        strategy="lazyOnload"
+        strategy="afterInteractive"
         charSet="UTF-8"
-        defer
+        onLoad={mountReviews}
         onReady={mountReviews}
         onError={() => setFailed(true)}
       />
